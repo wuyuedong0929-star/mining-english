@@ -1,0 +1,431 @@
+{
+  "day": 43,
+  "date": "2026-12-10",
+  "title": "Traceability Audit, Supplier Due Diligence and Chain of Custody｜矿产溯源审计、供应商尽调与监管链",
+  "english": "A 70-minute bilingual high-pressure lesson for Rwanda mineral trading teams covering supplier due diligence, mine-site records, chain of custody, traceability evidence, compliance holds and export-readiness decisions.",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "1. Pronunciation warm-up｜发音热身",
+      "english": "Practise clear stress and final consonants.",
+      "hint": "每个短语读两遍，注意重音和词尾。",
+      "lines": [
+        [
+          "chain of custody",
+          "监管链"
+        ],
+        [
+          "source verification",
+          "来源核验"
+        ],
+        [
+          "supplier due diligence",
+          "供应商尽职调查"
+        ],
+        [
+          "mine-site register",
+          "矿点登记簿"
+        ],
+        [
+          "traceability record",
+          "可追溯记录"
+        ],
+        [
+          "risk assessment",
+          "风险评估"
+        ],
+        [
+          "document retention",
+          "文件留存"
+        ],
+        [
+          "compliance hold",
+          "合规暂缓"
+        ],
+        [
+          "origin declaration",
+          "原产地声明"
+        ],
+        [
+          "audit trail",
+          "审计轨迹"
+        ]
+      ]
+    },
+    {
+      "title": "2. Ten high-frequency phrases｜10个高频词组",
+      "english": "Learn the phrases used in supplier onboarding and traceability reviews.",
+      "hint": "朗读后用每个词组造一个工作句。",
+      "lines": [
+        [
+          "verified supply source",
+          "已核实的供应来源"
+        ],
+        [
+          "upstream supplier",
+          "上游供应商"
+        ],
+        [
+          "site production record",
+          "矿点生产记录"
+        ],
+        [
+          "movement authorization",
+          "运输授权"
+        ],
+        [
+          "sealed transfer note",
+          "封签交接单"
+        ],
+        [
+          "record reconciliation",
+          "记录核对"
+        ],
+        [
+          "risk-based review",
+          "基于风险的审查"
+        ],
+        [
+          "supporting evidence",
+          "支持性证据"
+        ],
+        [
+          "corrective action plan",
+          "整改计划"
+        ],
+        [
+          "release approval",
+          "放行批准"
+        ]
+      ]
+    },
+    {
+      "title": "3. Ten core sentences｜10个核心句",
+      "english": "Use precise language to request evidence and assign actions.",
+      "hint": "先读英文，再遮住英文复述中文。",
+      "lines": [
+        [
+          "Please provide the supplier's current registration documents.",
+          "请提供供应商最新注册文件。"
+        ],
+        [
+          "We need to verify the declared source before accepting the lot.",
+          "接收该批货物前，我们需要核实申报来源。"
+        ],
+        [
+          "The production record must reconcile with the dispatch quantity.",
+          "生产记录必须与发运数量相符。"
+        ],
+        [
+          "Please identify every transfer point in the chain of custody.",
+          "请列明监管链中的每一个交接点。"
+        ],
+        [
+          "An incomplete record must be escalated for review.",
+          "记录不完整必须升级审查。"
+        ],
+        [
+          "Do not alter the original document after approval.",
+          "批准后不得擅自修改原始文件。"
+        ],
+        [
+          "Keep a copy of each signed handover note.",
+          "每份签署的交接单都要留档。"
+        ],
+        [
+          "The compliance team will assess the discrepancy independently.",
+          "合规团队将独立评估该差异。"
+        ],
+        [
+          "The shipment remains on hold until the evidence is verified.",
+          "证据核实前，该批货物继续暂缓发运。"
+        ],
+        [
+          "Please submit a corrective action plan with clear deadlines.",
+          "请提交列明明确期限的整改计划。"
+        ]
+      ]
+    },
+    {
+      "title": "4. Numbers, quantities and reconciliation｜数字与数量核对",
+      "english": "All figures below are fictional training examples, not market data.",
+      "hint": "练习数量、比例、日期和差额的英文表达。",
+      "lines": [
+        [
+          "The register shows 18.4 tonnes received and 18.1 tonnes dispatched.",
+          "登记簿显示收货18.4吨，发运18.1吨。"
+        ],
+        [
+          "The unexplained variance is 0.3 metric tonnes.",
+          "未解释差额为0.3公吨。"
+        ],
+        [
+          "Three transfer notes are missing from the file.",
+          "档案缺少三份交接单。"
+        ],
+        [
+          "The review covers records from 1 to 10 December.",
+          "本次审查覆盖12月1日至10日的记录。"
+        ],
+        [
+          "The supplier must respond within two working days.",
+          "供应商必须在两个工作日内回复。"
+        ],
+        [
+          "The sample register contains 24 sealed entries.",
+          "样品登记簿共有24条封存记录。"
+        ]
+      ]
+    },
+    {
+      "title": "5. Shadowing｜影子跟读",
+      "english": "Repeat each sentence in meaningful chunks, first slowly and then naturally.",
+      "hint": "每句跟读三遍，按意群停顿。",
+      "lines": [
+        [
+          "Before approving a supplier, verify its registration, declared operating site, and authorized representatives.",
+          "批准供应商前，核实其注册信息、申报经营地点和授权代表。"
+        ],
+        [
+          "Reconcile production, inventory, transport, and receipt records before confirming the origin of the minerals.",
+          "确认矿产来源前，核对生产、库存、运输和收货记录。"
+        ],
+        [
+          "If a material discrepancy remains unresolved, preserve the evidence and place the shipment on compliance hold.",
+          "如果重大差异仍未解决，应保存证据并对货物实施合规暂缓。"
+        ]
+      ]
+    },
+    {
+      "title": "6. Small Talk｜商务寒暄",
+      "english": "Open a compliance meeting politely and move to the purpose.",
+      "hint": "保持礼貌，但尽快进入会议目标。",
+      "lines": [
+        [
+          "Thank you for making the records available for review.",
+          "感谢您提供记录供我们审查。"
+        ],
+        [
+          "Could you briefly explain how your site records daily production?",
+          "您能简要介绍矿点如何记录每日产量吗？"
+        ],
+        [
+          "We would like to understand the handover process between the site and the warehouse.",
+          "我们希望了解矿点与仓库之间的交接流程。"
+        ],
+        [
+          "Let's agree on the evidence required and the person responsible for each item.",
+          "我们先确定所需证据以及每项工作的负责人。"
+        ]
+      ]
+    },
+    {
+      "title": "7. Mining business｜供应商尽调与溯源",
+      "english": "Scenario: a supplier cannot reconcile its declared source with site and stock records.",
+      "hint": "压力点：供应商催促收货、记录缺失、来源说明前后不一致。",
+      "lines": [
+        [
+          "Supplier: The minerals came from our usual source, so we need you to accept the delivery today.",
+          "供应商：矿石来自我们通常的来源，因此希望你们今天收货。"
+        ],
+        [
+          "Buyer: We cannot rely on a verbal statement; please provide the site and dispatch records.",
+          "买方：我们不能仅凭口头说明，请提供矿点和发运记录。"
+        ],
+        [
+          "Compliance: The declared source differs from the location shown in the supporting documents.",
+          "合规：申报来源与支持文件显示的地点不一致。"
+        ],
+        [
+          "Buyer: Keep the lot segregated while we reconcile the records.",
+          "买方：核对记录期间，请将该批货物单独隔离。"
+        ],
+        [
+          "Supplier: Can we correct the declaration after delivery?",
+          "供应商：交货后我们能否更正申报？"
+        ],
+        [
+          "Compliance: Any correction must be transparent, supported, dated, and approved under procedure.",
+          "合规：任何更正都必须透明、有证据、注明日期并按程序批准。"
+        ]
+      ]
+    },
+    {
+      "title": "8. Transport, escort and customs｜运输押运与海关",
+      "english": "Scenario: the dispatch note and receiving register show different seal references.",
+      "hint": "压力点：封签编号不一致、车辆等待、承运方要求先放行。",
+      "lines": [
+        [
+          "Stop the handover and keep the cargo under documented control.",
+          "暂停交接，并对货物实施有记录的管控。"
+        ],
+        [
+          "Photograph the seal and record the vehicle, driver, location, and time.",
+          "拍摄封签并记录车辆、司机、地点和时间。"
+        ],
+        [
+          "Compare the dispatch note with the warehouse receiving register.",
+          "将发运单与仓库收货登记簿进行核对。"
+        ],
+        [
+          "Notify the logistics supervisor and compliance officer immediately.",
+          "立即通知物流主管和合规负责人。"
+        ],
+        [
+          "Do not amend the record to make the two references appear consistent.",
+          "不得为了让两个编号看起来一致而修改记录。"
+        ],
+        [
+          "Release the cargo only after the discrepancy is resolved and authorized.",
+          "差异解决并获得授权后方可放行货物。"
+        ]
+      ]
+    },
+    {
+      "title": "9. Fifteen-minute role-play｜15分钟角色扮演",
+      "english": "Run three five-minute rounds: challenge, evidence review, and decision.",
+      "hint": "角色：采购、供应商、合规、仓库、物流。必须明确决定、责任人和期限。",
+      "lines": [
+        [
+          "Buyer: We have a delivery waiting, but the source records are incomplete. What evidence can you provide now?",
+          "采购：有一批货正在等待收货，但来源记录不完整。你现在能提供什么证据？"
+        ],
+        [
+          "Supplier: We can send the site register later. Please accept the cargo first.",
+          "供应商：我们稍后可以发送矿点登记簿，请先收货。"
+        ],
+        [
+          "Compliance: We cannot waive source verification. The lot must remain segregated.",
+          "合规：我们不能免除来源核验，该批货物必须继续隔离。"
+        ],
+        [
+          "Warehouse: I have recorded the package count, seal reference, and arrival time.",
+          "仓库：我已记录件数、封签编号和到达时间。"
+        ],
+        [
+          "Logistics: The carrier is requesting release. Who will issue the written instruction?",
+          "物流：承运方正在要求放行，谁来出具书面指令？"
+        ],
+        [
+          "Buyer: No release until compliance signs the reconciliation result. The supplier must provide the missing records by tomorrow noon.",
+          "采购：合规签署核对结果前不得放行。供应商必须在明日中午前提供缺失记录。"
+        ],
+        [
+          "Compliance: I will issue the evidence checklist today and record the final decision.",
+          "合规：我今天出具证据清单并记录最终决定。"
+        ]
+      ]
+    },
+    {
+      "title": "10. Five-sentence dictation｜5句听写",
+      "english": "Read the Chinese prompt, dictate the English, then compare.",
+      "hint": "每句先听写，再检查冠词、时态和单复数。",
+      "lines": [
+        [
+          "Verify the declared source before accepting the minerals.",
+          "接收矿产前核实申报来源。"
+        ],
+        [
+          "Every transfer must be supported by a signed record.",
+          "每次交接都必须有签署记录支持。"
+        ],
+        [
+          "The unexplained variance requires an independent review.",
+          "未解释差异需要独立审查。"
+        ],
+        [
+          "Keep the shipment on hold until approval is documented.",
+          "批准形成书面记录前，货物继续暂缓。"
+        ],
+        [
+          "Assign an owner and deadline to every corrective action.",
+          "每项整改措施都要指定负责人和期限。"
+        ]
+      ]
+    },
+    {
+      "title": "11. Five speaking questions｜5题口语",
+      "english": "Answer each question for 30 to 45 seconds using position, evidence, action.",
+      "hint": "每题回答30–45秒，不要只回答 yes 或 no。",
+      "lines": [
+        [
+          "What documents would you request before onboarding a new mineral supplier?",
+          "新矿产供应商准入前，你会要求哪些文件？"
+        ],
+        [
+          "How would you investigate a difference between production and dispatch quantities?",
+          "如何调查生产数量与发运数量之间的差异？"
+        ],
+        [
+          "What would you do if a supplier asked you to accept cargo before verification?",
+          "供应商要求核验前先收货，你会怎么做？"
+        ],
+        [
+          "How should a seal discrepancy be recorded and escalated?",
+          "封签差异应如何记录和升级处理？"
+        ],
+        [
+          "When can a shipment be released after a compliance hold?",
+          "合规暂缓后，什么条件下可以放行货物？"
+        ]
+      ]
+    },
+    {
+      "title": "12. Review and variation｜前三课变化复习",
+      "english": "Convert routine statements into auditable instructions.",
+      "hint": "将普通表达升级为可审计、可执行的管理指令。",
+      "lines": [
+        [
+          "Basic: Check the source. Advanced: Verify the declared source against registration, site, production, and dispatch records.",
+          "基础：检查来源。进阶：将申报来源与注册、矿点、生产和发运记录核对。"
+        ],
+        [
+          "Basic: The seal is different. Advanced: Record both references, preserve photographs, and obtain written clearance before release.",
+          "基础：封签不同。进阶：记录两个编号、保存照片，并在放行前取得书面批准。"
+        ],
+        [
+          "Basic: The supplier must fix it. Advanced: Issue a corrective action request with evidence requirements, an owner, and a deadline.",
+          "基础：供应商必须整改。进阶：发出整改要求，明确证据要求、负责人和截止时间。"
+        ]
+      ]
+    },
+    {
+      "title": "13. Complete work statement｜完整工作陈述",
+      "english": "Deliver a concise management update covering facts, exposure, controls, and next steps.",
+      "hint": "模拟向管理层汇报，控制在1–2分钟。",
+      "lines": [
+        [
+          "During the supplier review, we identified gaps between the declared source and the available production and dispatch records. The affected lot has been segregated, and the original documents and seal photographs have been preserved. We have requested the missing site register and signed transfer notes from the supplier. Compliance will reconcile the records independently and document any remaining variance. Logistics has been instructed not to release the cargo until written clearance is issued. Procurement will track the corrective action deadline and report the outcome to management.",
+          "在供应商审查中，我们发现申报来源与现有生产、发运记录之间存在缺口。相关货物已隔离，原始文件和封签照片均已保存。我们已要求供应商补交矿点登记簿和签署的交接单。合规部门将独立核对记录，并记录任何剩余差异。物流部门已接到指令，在取得书面放行前不得放货。采购部门将跟踪整改期限并向管理层报告结果。"
+        ]
+      ]
+    },
+    {
+      "title": "14. Completion checklist｜完成清单",
+      "english": "Mark the lesson complete only when you can perform each task without reading.",
+      "hint": "逐项自测，未掌握的句子加入明日复习。",
+      "lines": [
+        [
+          "I can request and assess supplier due-diligence documents.",
+          "我能要求并评估供应商尽调文件。"
+        ],
+        [
+          "I can reconcile production, stock, dispatch, and receipt records.",
+          "我能核对生产、库存、发运和收货记录。"
+        ],
+        [
+          "I can explain chain-of-custody controls and transfer evidence.",
+          "我能解释监管链控制和交接证据。"
+        ],
+        [
+          "I can issue a documented compliance hold and escalation.",
+          "我能发出有记录的合规暂缓和升级指令。"
+        ],
+        [
+          "I can brief management with facts, owners, and deadlines.",
+          "我能用事实、负责人和期限向管理层汇报。"
+        ]
+      ]
+    }
+  ]
+}
