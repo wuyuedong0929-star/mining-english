@@ -1,0 +1,469 @@
+{
+  "day": 46,
+  "date": "2026-12-13",
+  "title": "矿石现场验货、封样与交接控制",
+  "english": "Ore Inspection, Sample Sealing and Chain-of-Custody Control",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "minutes": 4,
+      "lines": [
+        [
+          "representative sample",
+          "代表性样品"
+        ],
+        [
+          "sampling procedure",
+          "取样程序"
+        ],
+        [
+          "tamper-evident seal",
+          "防拆封签"
+        ],
+        [
+          "chain of custody",
+          "样品流转链"
+        ],
+        [
+          "weighbridge ticket",
+          "地磅单"
+        ],
+        [
+          "moisture content",
+          "水分含量"
+        ],
+        [
+          "gross and net weight",
+          "毛重与净重"
+        ],
+        [
+          "independent witness",
+          "独立见证人"
+        ],
+        [
+          "discrepancy report",
+          "差异报告"
+        ],
+        [
+          "release authorization",
+          "放行授权"
+        ]
+      ]
+    },
+    {
+      "title": "10个高频词｜Ten key terms",
+      "minutes": 5,
+      "lines": [
+        [
+          "lot identification",
+          "批次识别"
+        ],
+        [
+          "sampling point",
+          "取样点"
+        ],
+        [
+          "duplicate sample",
+          "平行样"
+        ],
+        [
+          "retained sample",
+          "留样"
+        ],
+        [
+          "seal register",
+          "封签登记簿"
+        ],
+        [
+          "handover record",
+          "交接记录"
+        ],
+        [
+          "weighing certificate",
+          "称重证明"
+        ],
+        [
+          "assay certificate",
+          "化验证书"
+        ],
+        [
+          "inspection hold",
+          "待检暂停状态"
+        ],
+        [
+          "joint verification",
+          "联合核验"
+        ]
+      ]
+    },
+    {
+      "title": "10个核心句｜Ten core sentences",
+      "minutes": 7,
+      "lines": [
+        [
+          "Please confirm the lot number before we start sampling.",
+          "取样前请确认批次编号。"
+        ],
+        [
+          "Both parties must witness the sampling procedure.",
+          "双方必须共同见证取样程序。"
+        ],
+        [
+          "We will prepare sealed samples for each party.",
+          "我们将为双方分别准备封样。"
+        ],
+        [
+          "Every seal number must be entered in the register.",
+          "每个封签编号都必须登记。"
+        ],
+        [
+          "Please photograph the sample labels and the seals.",
+          "请拍摄样品标签和封签照片。"
+        ],
+        [
+          "The weighing ticket must show the gross, tare and net weight.",
+          "磅单必须列明毛重、皮重和净重。"
+        ],
+        [
+          "Any difference must be recorded before the truck leaves.",
+          "卡车离开前必须记录所有差异。"
+        ],
+        [
+          "No one may replace a sample without written approval.",
+          "未经书面批准，任何人不得更换样品。"
+        ],
+        [
+          "The inspection hold remains until the documents are checked.",
+          "文件核验完成前，货物保持待检状态。"
+        ],
+        [
+          "Release requires confirmation from the authorized officer.",
+          "放行必须取得授权人员确认。"
+        ]
+      ]
+    },
+    {
+      "title": "数字、重量与水分｜Numbers and measurements",
+      "minutes": 5,
+      "lines": [
+        [
+          "For practice, the gross weight is 18.4 metric tonnes.",
+          "练习数据：毛重为18.4公吨。"
+        ],
+        [
+          "The tare weight is 6.2 tonnes, so the net weight is 12.2 tonnes.",
+          "皮重为6.2吨，因此净重为12.2吨。"
+        ],
+        [
+          "Assume moisture content is 3.5 percent.",
+          "假设水分含量为3.5%。"
+        ],
+        [
+          "The illustrative dry weight is 11.773 tonnes.",
+          "示例干重为11.773吨。"
+        ],
+        [
+          "Please read the seal number digit by digit.",
+          "请逐位读出封签编号。"
+        ],
+        [
+          "These figures are training examples, not transaction data.",
+          "这些数字仅用于训练，不代表真实交易数据。"
+        ]
+      ]
+    },
+    {
+      "title": "Shadowing跟读",
+      "minutes": 5,
+      "lines": [
+        [
+          "Before unloading, we verify the truck number and seal condition.",
+          "卸货前，我们核验车牌号和封签状态。"
+        ],
+        [
+          "The inspection team records the lot identity and sampling locations.",
+          "验货团队记录批次身份和取样位置。"
+        ],
+        [
+          "Each sample is labelled, sealed and signed by the witnesses.",
+          "每份样品均由见证人贴标、封存并签字。"
+        ],
+        [
+          "We keep photographs and handover records for traceability.",
+          "我们保存照片和交接记录以便追溯。"
+        ],
+        [
+          "If a seal is broken, the affected material must remain on hold.",
+          "如果封签破损，相关物料必须继续暂停处理。"
+        ]
+      ]
+    },
+    {
+      "title": "Small Talk商务寒暄",
+      "minutes": 3,
+      "lines": [
+        [
+          "Good morning. Thank you for attending the joint inspection.",
+          "早上好，感谢参加联合验货。"
+        ],
+        [
+          "Would you like to review the inspection plan first?",
+          "您想先查看验货计划吗？"
+        ],
+        [
+          "Yes, let us agree on the sampling points and responsibilities.",
+          "好的，我们先确认取样点和各方职责。"
+        ],
+        [
+          "That works. We will document any issue before proceeding.",
+          "可以，继续之前我们会记录任何问题。"
+        ]
+      ]
+    },
+    {
+      "title": "矿业采购与验货沟通｜Mining inspection",
+      "minutes": 6,
+      "lines": [
+        [
+          "Buyer: We need to verify the lot identity before accepting the delivery.",
+          "买方：收货前我们需要核实批次身份。"
+        ],
+        [
+          "Supplier: The material is from the declared production site.",
+          "供应商：这批物料来自申报的生产地点。"
+        ],
+        [
+          "Buyer: Please provide the source and transport documents for review.",
+          "买方：请提供来源和运输文件供核查。"
+        ],
+        [
+          "Inspector: The visible condition is acceptable, but the assay is still pending.",
+          "检验员：外观状态可以接受，但化验结果仍待确认。"
+        ],
+        [
+          "Buyer: Acceptance of delivery does not mean final acceptance of grade.",
+          "买方：接收货物不代表最终认可品位。"
+        ],
+        [
+          "Supplier: Can we jointly seal the retained samples today?",
+          "供应商：今天可以共同封存留样吗？"
+        ],
+        [
+          "Inspector: Yes. Both parties should sign the seal register.",
+          "检验员：可以，双方都应在封签登记簿上签字。"
+        ]
+      ]
+    },
+    {
+      "title": "运输押运与海关｜Transport and customs",
+      "minutes": 5,
+      "lines": [
+        [
+          "The dispatch team must match the truck number with the transport permit.",
+          "发运团队必须核对车牌号与运输许可。"
+        ],
+        [
+          "The escort officer records the departure and arrival condition.",
+          "押运人员记录出发和到达时的状态。"
+        ],
+        [
+          "The seal number must match the loading report and customs documents.",
+          "封签编号必须与装车报告和海关文件一致。"
+        ],
+        [
+          "Do not alter the cargo description to avoid an inspection delay.",
+          "不得为避免查验延误而修改货物描述。"
+        ],
+        [
+          "Report a broken seal immediately and preserve the evidence.",
+          "封签破损应立即报告并保存证据。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟高压角色扮演｜Pressure role-play",
+      "minutes": 15,
+      "lines": [
+        [
+          "Scenario 1: The supplier asks you to accept a lot before the joint sample is sealed.",
+          "情景一：供应商要求在联合封样前接收批次。"
+        ],
+        [
+          "Supplier: We are in a hurry. You can sign now and we will seal it later.",
+          "供应商：我们赶时间。你现在签字，之后再封样。"
+        ],
+        [
+          "Model: I can confirm physical receipt only after the required checks. We must complete joint sampling and sealing first.",
+          "示范：只有完成必要核查后，我才能确认实物接收。我们必须先完成联合取样和封样。"
+        ],
+        [
+          "Scenario 2: The seal number on the truck differs from the dispatch record.",
+          "情景二：卡车封签号与发运记录不一致。"
+        ],
+        [
+          "Driver: It is probably a typing error. Please let us unload.",
+          "司机：可能只是录入错误，请让我们卸货。"
+        ],
+        [
+          "Model: We cannot assume that. Keep the cargo on hold, photograph the seal and notify the authorized supervisor.",
+          "示范：我们不能直接假定如此。货物应暂停处理，拍摄封签并通知授权主管。"
+        ],
+        [
+          "Scenario 3: A party disputes the moisture reading.",
+          "情景三：一方对水分读数提出异议。"
+        ],
+        [
+          "Supplier: Your moisture result is too high. Use our figure instead.",
+          "供应商：你们测出的水分太高，请采用我们的数据。"
+        ],
+        [
+          "Model: Let us review the instrument calibration, test method and retained sample. We will record both results without changing the original data.",
+          "示范：我们核查仪器校准、检测方法和留样。双方结果均应记录，不得修改原始数据。"
+        ],
+        [
+          "Scenario 4: The escort requests release before customs documents are complete.",
+          "情景四：押运人员要求在海关文件完成前放行。"
+        ],
+        [
+          "Model: The cargo can move only under the approved procedure. Customs documentation and release authorization must be confirmed first.",
+          "示范：货物只能按获批程序运输。必须先确认海关文件和放行授权。"
+        ]
+      ]
+    },
+    {
+      "title": "5句听写｜Dictation",
+      "minutes": 4,
+      "lines": [
+        [
+          "The sample seal number must be recorded immediately.",
+          "样品封签编号必须立即登记。"
+        ],
+        [
+          "Both parties witnessed the weighing procedure.",
+          "双方共同见证了称重程序。"
+        ],
+        [
+          "The truck remains in the designated inspection area.",
+          "卡车继续停留在指定查验区域。"
+        ],
+        [
+          "A broken seal must be reported without delay.",
+          "封签破损必须立即报告。"
+        ],
+        [
+          "Final acceptance is subject to the assay result.",
+          "最终接收以化验结果为准。"
+        ]
+      ]
+    },
+    {
+      "title": "5道口语题｜Speaking",
+      "minutes": 4,
+      "lines": [
+        [
+          "How do you protect sample integrity?",
+          "你如何保护样品完整性？"
+        ],
+        [
+          "Model: We label, seal, photograph and register every sample with witnesses.",
+          "示范：我们对每份样品贴标、封存、拍照并由见证人登记。"
+        ],
+        [
+          "What do you do if the seal number does not match?",
+          "封签编号不一致时怎么办？"
+        ],
+        [
+          "Model: I stop the affected process, preserve evidence and escalate the discrepancy.",
+          "示范：我暂停相关流程、保存证据并上报差异。"
+        ],
+        [
+          "Does physical receipt mean final grade acceptance?",
+          "实物接收是否意味着最终认可品位？"
+        ],
+        [
+          "Model: No. Final acceptance follows the agreed assay and contract terms.",
+          "示范：不意味着。最终认可应依据约定化验和合同条款。"
+        ]
+      ]
+    },
+    {
+      "title": "近期课程复习｜Review",
+      "minutes": 3,
+      "lines": [
+        [
+          "Reconcile the purchase order, receipt and invoice before payment.",
+          "付款前核对采购订单、收货记录和发票。"
+        ],
+        [
+          "Keep disputed amounts on hold until documented review is complete.",
+          "争议金额在书面复核完成前保持暂停。"
+        ],
+        [
+          "Verify any change of beneficiary independently.",
+          "独立核验任何收款人变更。"
+        ],
+        [
+          "Keep the customs declaration consistent with the actual cargo.",
+          "海关申报必须与实际货物一致。"
+        ]
+      ]
+    },
+    {
+      "title": "完整工作陈述｜Workplace briefing",
+      "minutes": 3,
+      "lines": [
+        [
+          "Good morning. I am briefing you on today's mineral inspection.",
+          "早上好，我汇报今天的矿产品验货情况。"
+        ],
+        [
+          "The team verified the lot identity, truck details and visible seal condition.",
+          "团队核实了批次身份、车辆信息和封签外观状态。"
+        ],
+        [
+          "We completed joint sampling and recorded each sample number in the register.",
+          "我们完成联合取样，并将每个样品编号登记在册。"
+        ],
+        [
+          "The weighing records and transport documents are being cross-checked.",
+          "称重记录和运输文件正在交叉核对。"
+        ],
+        [
+          "The assay result is pending, so final grade acceptance has not been issued.",
+          "化验结果尚未出具，因此尚未作出最终品位认可。"
+        ],
+        [
+          "Any discrepancy will remain documented and escalated to the authorized manager.",
+          "所有差异都会留档并上报授权经理。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "minutes": 1,
+      "lines": [
+        [
+          "I can explain the sampling and sealing procedure.",
+          "我能解释取样和封样程序。"
+        ],
+        [
+          "I can read weights and moisture figures accurately.",
+          "我能准确读出重量和水分数据。"
+        ],
+        [
+          "I can respond to a seal discrepancy without bypassing controls.",
+          "我能在不绕过控制程序的情况下处理封签差异。"
+        ],
+        [
+          "I can distinguish physical receipt from final assay acceptance.",
+          "我能区分实物接收与最终化验认可。"
+        ],
+        [
+          "I can deliver the workplace briefing clearly in English.",
+          "我能用英语清晰完成工作汇报。"
+        ]
+      ]
+    }
+  ]
+}
