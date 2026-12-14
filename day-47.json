@@ -1,0 +1,412 @@
+{
+  "day": 47,
+  "date": "2026-12-14",
+  "title": "现场验货、品位争议与付款放行",
+  "duration_minutes": 70,
+  "language": "English-Chinese",
+  "modules": [
+    {
+      "name": "1. Pronunciation 发音",
+      "minutes": 4,
+      "items": [
+        [
+          "assay",
+          "/əˈseɪ/",
+          "化验、品位分析"
+        ],
+        [
+          "moisture",
+          "/ˈmɔɪstʃə/",
+          "水分"
+        ],
+        [
+          "sealed",
+          "/siːld/",
+          "已封存的"
+        ],
+        [
+          "weighbridge",
+          "/ˈweɪbrɪdʒ/",
+          "地磅"
+        ],
+        [
+          "dispatch",
+          "/dɪˈspætʃ/",
+          "发运"
+        ],
+        [
+          "discrepancy",
+          "/dɪˈskrepənsi/",
+          "差异"
+        ],
+        [
+          "custody",
+          "/ˈkʌstədi/",
+          "保管、监管"
+        ],
+        [
+          "clearance",
+          "/ˈklɪərəns/",
+          "清关"
+        ],
+        [
+          "release",
+          "/rɪˈliːs/",
+          "放行"
+        ],
+        [
+          "reconcile",
+          "/ˈrekənsaɪl/",
+          "核对、调节"
+        ]
+      ]
+    },
+    {
+      "name": "2. Ten words 十个词",
+      "items": [
+        [
+          "gross weight",
+          "毛重"
+        ],
+        [
+          "tare weight",
+          "皮重"
+        ],
+        [
+          "net weight",
+          "净重"
+        ],
+        [
+          "sampling protocol",
+          "取样规程"
+        ],
+        [
+          "referee sample",
+          "仲裁样"
+        ],
+        [
+          "chain of custody",
+          "样品监管链"
+        ],
+        [
+          "loading list",
+          "装车清单"
+        ],
+        [
+          "出口申报 declaration",
+          "出口申报"
+        ],
+        [
+          "payment hold",
+          "暂停付款"
+        ],
+        [
+          "release note",
+          "放行单"
+        ]
+      ]
+    },
+    {
+      "name": "3. Ten sentences 十个句子",
+      "items": [
+        [
+          "Please confirm the gross, tare and net weights on the weighbridge ticket.",
+          "请确认地磅单上的毛重、皮重和净重。"
+        ],
+        [
+          "Sampling must follow the agreed written protocol.",
+          "取样必须遵循双方约定的书面规程。"
+        ],
+        [
+          "Each sample bag must be labelled and sealed in both parties’ presence.",
+          "每个样品袋必须在双方在场时贴标签并封样。"
+        ],
+        [
+          "We need three identical samples for the buyer, seller and referee laboratory.",
+          "我们需要三份一致样品，分别交买方、卖方和仲裁实验室。"
+        ],
+        [
+          "Please record the seal numbers in the handover sheet.",
+          "请在交接表中记录封条编号。"
+        ],
+        [
+          "Payment will remain on hold until the assay is agreed.",
+          "化验结果达成一致前，付款暂缓。"
+        ],
+        [
+          "Any weight discrepancy must be reported before dispatch.",
+          "任何重量差异必须在发运前报告。"
+        ],
+        [
+          "The transporter must sign for every sealed package received.",
+          "承运人必须对收到的每个封装件签收。"
+        ],
+        [
+          "Customs documents must match the actual cargo and declared quantities.",
+          "海关文件必须与实际货物及申报数量一致。"
+        ],
+        [
+          "No cargo may be released without written authorization.",
+          "没有书面授权，不得放行货物。"
+        ]
+      ]
+    },
+    {
+      "name": "4. Numbers 数字训练",
+      "items": [
+        [
+          "1,250 kilograms = one thousand two hundred and fifty kilograms",
+          "1,250千克：一千二百五十千克"
+        ],
+        [
+          "0.35 percent moisture = zero point three five percent",
+          "水分0.35%：百分之零点三五"
+        ],
+        [
+          "Three samples, six seals, two witnesses.",
+          "三份样品、六个封条、两名见证人。"
+        ],
+        [
+          "Read back every digit in the seal and truck numbers.",
+          "封条号和车牌号必须逐位复诵确认。"
+        ]
+      ]
+    },
+    {
+      "name": "5. Shadowing 跟读",
+      "items": [
+        [
+          "Stop the loading until the weight is reconciled.",
+          "重量核对一致前，暂停装车。"
+        ],
+        [
+          "Both parties must witness the sampling and sealing.",
+          "双方必须共同见证取样和封样。"
+        ],
+        [
+          "The documents must reflect the cargo actually inspected.",
+          "单证必须反映实际验收的货物。"
+        ],
+        [
+          "We will release payment only after approval.",
+          "只有审批通过后我们才会放款。"
+        ]
+      ]
+    },
+    {
+      "name": "6. Small talk 商务寒暄",
+      "items": [
+        [
+          "How was the road condition this morning? — The road was manageable, but the last section was slow.",
+          "今天上午路况怎么样？——总体还可以，但最后一段比较慢。"
+        ],
+        [
+          "Shall we review the inspection plan before the team arrives? — Yes, let us confirm the roles first.",
+          "检查组到达前要不要先过一遍验货计划？——好，先确认各自职责。"
+        ]
+      ]
+    },
+    {
+      "name": "7. Mining operations 矿业业务",
+      "items": [
+        [
+          "Separate lots by source and keep each lot identifiable.",
+          "按来源分批，确保每批货物可识别。"
+        ],
+        [
+          "Record the sampling point, time, method and witnesses.",
+          "记录取样点、时间、方法及见证人。"
+        ],
+        [
+          "Do not mix material before representative sampling is completed.",
+          "代表性取样完成前不得混料。"
+        ],
+        [
+          "Compare the laboratory result with the contract’s agreed basis and tolerance.",
+          "依据合同约定的计价基础和容差比较化验结果。"
+        ],
+        [
+          "If results differ materially, activate the referee-assay procedure.",
+          "若结果差异重大，启动仲裁化验程序。"
+        ]
+      ]
+    },
+    {
+      "name": "8. Escort and customs 押运与海关",
+      "items": [
+        [
+          "Verify the driver’s identity, vehicle registration and route authorization.",
+          "核验司机身份、车辆登记及路线授权。"
+        ],
+        [
+          "The escort log should show departure, checkpoints, arrival and handover times.",
+          "押运记录应载明出发、检查点、到达和交接时间。"
+        ],
+        [
+          "Keep permits, invoices, packing lists and transport documents consistent.",
+          "确保许可证、发票、装箱单和运输单证一致。"
+        ],
+        [
+          "Report any seal damage or route deviation immediately.",
+          "封条损坏或路线偏离必须立即报告。"
+        ],
+        [
+          "Never alter a customs declaration to conceal a discrepancy.",
+          "不得为掩盖差异而篡改海关申报。"
+        ]
+      ]
+    },
+    {
+      "name": "9. Role-play 15-minute negotiation",
+      "minutes": 15,
+      "items": [
+        [
+          "Buyer: The assay is below the contractual grade. We cannot approve the full payment yet.",
+          "买方：化验品位低于合同约定，我们暂时不能批准全额付款。"
+        ],
+        [
+          "Seller: We request a joint review of the sampling records and retained samples.",
+          "卖方：我们要求共同复核取样记录及留存样品。"
+        ],
+        [
+          "Buyer: Agreed. Please keep the cargo segregated and maintain the seals.",
+          "买方：同意。请保持货物分批存放并维持封条完整。"
+        ],
+        [
+          "Seller: We propose sending the referee sample to the laboratory named in the contract.",
+          "卖方：我们建议将仲裁样送至合同指定实验室。"
+        ],
+        [
+          "Buyer: Once the result is final, we will reconcile the payable amount and issue written approval.",
+          "买方：最终结果出来后，我们将核算应付款并出具书面批准。"
+        ],
+        [
+          "Seller: Please confirm that storage and transport costs will be handled under the contract.",
+          "卖方：请确认仓储和运输费用按合同处理。"
+        ],
+        [
+          "Buyer: Confirmed, subject to documented invoices and the agreed responsibility allocation.",
+          "买方：确认，但须提供正式票据并按约定划分责任。"
+        ]
+      ]
+    },
+    {
+      "name": "10. Dictation 五句听写",
+      "items": [
+        [
+          "The sample seals must remain intact until the laboratory receives them.",
+          "样品封条必须保持完整，直到实验室签收。"
+        ],
+        [
+          "Please attach the weighbridge ticket to the inspection report.",
+          "请将地磅单附在验货报告后。"
+        ],
+        [
+          "The shipment is subject to customs clearance and document verification.",
+          "该批货物须通过海关清关和单证核验。"
+        ],
+        [
+          "A disputed assay will be referred to the agreed independent laboratory.",
+          "有争议的化验结果将提交双方约定的独立实验室。"
+        ],
+        [
+          "Do not authorize payment based on an unverified verbal instruction.",
+          "不得依据未经核实的口头指令批准付款。"
+        ]
+      ]
+    },
+    {
+      "name": "11. Speaking 五句口语",
+      "items": [
+        [
+          "I will verify the seal numbers before signing.",
+          "签字前我会核对封条编号。"
+        ],
+        [
+          "Please stop the truck at the designated inspection area.",
+          "请将卡车停在指定检查区。"
+        ],
+        [
+          "We need a written explanation for this discrepancy.",
+          "我们需要对此差异作出书面说明。"
+        ],
+        [
+          "The cargo is not released yet.",
+          "货物尚未放行。"
+        ],
+        [
+          "I will report the result to the operations manager.",
+          "我会向运营经理报告结果。"
+        ]
+      ]
+    },
+    {
+      "name": "12. Review 复习",
+      "items": [
+        [
+          "assay / moisture / discrepancy / custody / clearance",
+          "化验 / 水分 / 差异 / 监管保管 / 清关"
+        ],
+        [
+          "gross weight − tare weight = net weight",
+          "毛重减皮重等于净重"
+        ],
+        [
+          "sample → label → seal → register → hand over",
+          "取样→贴标→封样→登记→交接"
+        ],
+        [
+          "No written approval, no release.",
+          "没有书面批准，不予放行。"
+        ]
+      ]
+    },
+    {
+      "name": "13. Work statement 工作陈述",
+      "items": [
+        [
+          "Today I supervised the inspection, verified the weight records and witnessed the sample sealing.",
+          "今天我监督了验货、核对了重量记录，并见证了样品封存。"
+        ],
+        [
+          "I identified a discrepancy and placed the payment approval on hold pending verification.",
+          "我发现一项差异，并在核实前暂停付款审批。"
+        ],
+        [
+          "All documents and handovers were recorded for audit and traceability.",
+          "所有单证和交接均已记录，以便审计和追溯。"
+        ]
+      ]
+    },
+    {
+      "name": "14. Checklist 执行清单",
+      "items": [
+        [
+          "Confirm contract lot, grade basis and tolerance.",
+          "确认合同批次、品位计价基础和容差。"
+        ],
+        [
+          "Verify scale calibration and weighbridge tickets.",
+          "核验地磅校准及称重单。"
+        ],
+        [
+          "Witness representative sampling and prepare retained samples.",
+          "见证代表性取样并留存样品。"
+        ],
+        [
+          "Record sample IDs, seal numbers, signatures and timestamps.",
+          "记录样品编号、封条号、签名和时间戳。"
+        ],
+        [
+          "Match cargo, transport and customs documents.",
+          "核对货物、运输和海关单证。"
+        ],
+        [
+          "Hold payment or release until authorized in writing.",
+          "取得书面授权前暂停付款或放行。"
+        ]
+      ]
+    }
+  ],
+  "note": "Training material only. Follow the applicable Rwandan laws, permits, contract terms and company SOPs; never falsify weights, assays, origin, customs declarations or traceability records."
+}
