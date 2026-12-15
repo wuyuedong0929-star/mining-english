@@ -1,0 +1,416 @@
+{
+  "day": 48,
+  "date": "2026-12-15",
+  "title": "矿石验收争议、独立复检与付款放行",
+  "duration_minutes": 70,
+  "language": "English-Chinese",
+  "objectives": [
+    "用英语界定取样、制样和化验责任",
+    "处理品位/重量差异与复检",
+    "把付款条件、封条和运输交接写入可审计记录"
+  ],
+  "modules": [
+    {
+      "no": 1,
+      "name": "Pronunciation 发音",
+      "minutes": 4,
+      "items": [
+        [
+          "assay",
+          "/əˈseɪ/",
+          "化验；品位分析"
+        ],
+        [
+          "discrepancy",
+          "/dɪˈskrepənsi/",
+          "差异；不一致"
+        ],
+        [
+          "referee",
+          "/ˌrefəˈriː/",
+          "仲裁的；第三方复检"
+        ],
+        [
+          "seal",
+          "/siːl/",
+          "封条；封存"
+        ],
+        [
+          "dispatch",
+          "/dɪˈspætʃ/",
+          "发运"
+        ],
+        [
+          "reconcile",
+          "/ˈrekənsaɪl/",
+          "核对并调节差异"
+        ]
+      ],
+      "practice": "重音落在 assay 第二音节；discrepancy 重音在第二音节。每词慢读3遍，再放入句子。"
+    },
+    {
+      "no": 2,
+      "name": "10 Key Terms 十个核心词",
+      "minutes": 5,
+      "items": [
+        [
+          "representative sample",
+          "代表性样品"
+        ],
+        [
+          "sampling protocol",
+          "取样规程"
+        ],
+        [
+          "moisture content",
+          "水分含量"
+        ],
+        [
+          "gross weight",
+          "毛重"
+        ],
+        [
+          "net weight",
+          "净重"
+        ],
+        [
+          "laboratory certificate",
+          "实验室证书"
+        ],
+        [
+          "referee assay",
+          "仲裁化验"
+        ],
+        [
+          "chain of custody",
+          "样品流转保管链"
+        ],
+        [
+          "payment release",
+          "付款放行"
+        ],
+        [
+          "customs declaration",
+          "海关申报单"
+        ]
+      ]
+    },
+    {
+      "no": 3,
+      "name": "10 Business Sentences 十句业务表达",
+      "minutes": 7,
+      "items": [
+        [
+          "Sampling must follow the agreed protocol.",
+          "取样必须遵循双方约定的规程。"
+        ],
+        [
+          "Both parties should witness the sampling process.",
+          "双方都应见证取样过程。"
+        ],
+        [
+          "Please record the seal number on the sample receipt.",
+          "请在样品收据上记录封条编号。"
+        ],
+        [
+          "The moisture result must be reported separately.",
+          "水分检测结果必须单独列示。"
+        ],
+        [
+          "We have identified a discrepancy between the two assays.",
+          "我们发现两份化验结果存在差异。"
+        ],
+        [
+          "The sealed umpire sample will be sent to an independent laboratory.",
+          "封存的仲裁样将送交独立实验室。"
+        ],
+        [
+          "No payment will be released until the documents are reconciled.",
+          "单据核对一致前，不予放款。"
+        ],
+        [
+          "Please confirm the net weight against the calibrated weighbridge ticket.",
+          "请依据经校准的地磅单确认净重。"
+        ],
+        [
+          "The transporter must sign for every handover.",
+          "承运人必须为每次交接签字。"
+        ],
+        [
+          "All export documents must match the final shipment details.",
+          "所有出口文件必须与最终装运信息一致。"
+        ]
+      ]
+    },
+    {
+      "no": 4,
+      "name": "Numbers & Figures 数字与数据",
+      "minutes": 4,
+      "items": [
+        [
+          "0.5 percentage points",
+          "0.5个百分点"
+        ],
+        [
+          "1,250 kilograms",
+          "1,250千克"
+        ],
+        [
+          "15 metric tonnes",
+          "15公吨"
+        ],
+        [
+          "within two business days",
+          "两个工作日内"
+        ],
+        [
+          "three sealed samples",
+          "三份封存样品"
+        ]
+      ],
+      "practice": "练习读出 12.75 tonnes、4.8% Sn、0.35% moisture；百分数、吨数和小数点必须读清。"
+    },
+    {
+      "no": 5,
+      "name": "Shadowing 跟读",
+      "minutes": 5,
+      "text": [
+        [
+          "We will use one agreed sampling protocol.",
+          "我们将采用一套双方认可的取样规程。"
+        ],
+        [
+          "Each sample will be labelled, sealed and signed by both parties.",
+          "每份样品都将由双方标记、封存并签字。"
+        ],
+        [
+          "If the results differ beyond the agreed tolerance, the umpire assay will apply.",
+          "如果检测结果超出约定误差范围，则以仲裁化验为准。"
+        ],
+        [
+          "Payment will be released only after weight, grade and documents are reconciled.",
+          "只有重量、品位和单据核对一致后，才会放款。"
+        ]
+      ],
+      "practice": "先听/读原句，再逐句跟读3轮；第二轮遮住英文，第三轮连续表达。"
+    },
+    {
+      "no": 6,
+      "name": "Small Talk 商务寒暄",
+      "minutes": 3,
+      "items": [
+        [
+          "How was the road condition to the site today?",
+          "今天去现场的路况怎么样？"
+        ],
+        [
+          "Thank you for arranging the inspection team.",
+          "感谢你安排验货团队。"
+        ],
+        [
+          "Let's keep the inspection focused and transparent.",
+          "我们尽量让验货过程聚焦且透明。"
+        ]
+      ]
+    },
+    {
+      "no": 7,
+      "name": "Mining Operations 矿业业务",
+      "minutes": 6,
+      "dialogue": [
+        [
+          "Buyer: What is the agreed basis for grade determination?",
+          "买方：双方约定的品位判定依据是什么？"
+        ],
+        [
+          "Seller: The composite sample will be prepared under joint supervision.",
+          "卖方：混合样将在双方共同监督下制备。"
+        ],
+        [
+          "Buyer: Please separate moisture from the dry-basis grade calculation.",
+          "买方：请在干基品位计算中单独扣除水分影响。"
+        ],
+        [
+          "Seller: The laboratory certificate will show the method and result.",
+          "卖方：实验室证书将列明检测方法和结果。"
+        ],
+        [
+          "Buyer: We also need the scale ticket and the batch reference.",
+          "买方：我们还需要地磅单和批次编号。"
+        ]
+      ],
+      "note": "谈判时先确认计价基准：湿吨/干吨、干基品位、水分扣减、取样方法、化验方法和允许误差。不要只谈一个品位数字。"
+    },
+    {
+      "no": 8,
+      "name": "Escort, Customs & Logistics 押运、海关与运输",
+      "minutes": 5,
+      "items": [
+        [
+          "The escort team must receive a signed dispatch instruction.",
+          "押运团队必须收到已签字的发运指令。"
+        ],
+        [
+          "Record the vehicle registration and driver identification.",
+          "记录车辆牌照和司机身份信息。"
+        ],
+        [
+          "Photograph the cargo, seals and loading condition before departure.",
+          "发车前拍摄货物、封条和装载状态。"
+        ],
+        [
+          "The customs declaration must reflect the actual cargo and supporting certificates.",
+          "海关申报必须反映实际货物及支持性证书。"
+        ],
+        [
+          "Any broken seal must be reported immediately and investigated.",
+          "任何封条破损都必须立即报告并调查。"
+        ]
+      ],
+      "checklist": [
+        "装车前核对批次、重量和封条",
+        "押运交接双方签名并记录时间",
+        "核对出口证、来源文件及海关申报",
+        "到达后检查封条完整性并留存照片"
+      ]
+    },
+    {
+      "no": 9,
+      "name": "15-minute Role Play 角色扮演",
+      "minutes": 15,
+      "scenario": "双方对同一批矿石的化验结果存在差异，买方要求暂停付款，卖方担心复检拖延。目标是在不泄露真实商业数据的前提下，协商复检和付款机制。",
+      "rounds": [
+        {
+          "time": "0–3 min",
+          "task": "Buyer states the discrepancy and requests a document hold. 买方说明差异并要求暂缓单据放行。"
+        },
+        {
+          "time": "3–6 min",
+          "task": "Seller explains sampling and asks to inspect the retained sample. 卖方解释取样过程并要求查看留样。"
+        },
+        {
+          "time": "6–9 min",
+          "task": "Both parties agree an independent laboratory and sealed umpire sample. 双方确定独立实验室及仲裁样封存方式。"
+        },
+        {
+          "time": "9–12 min",
+          "task": "Negotiate costs, turnaround time and tolerance. 协商费用、检测周期及误差范围。"
+        },
+        {
+          "time": "12–15 min",
+          "task": "Confirm conditional payment release and signed minutes. 确认附条件付款放行并签署会议纪要。"
+        }
+      ],
+      "model_lines": [
+        [
+          "We propose an independent referee assay using the sealed sample.",
+          "我们建议使用封存样进行独立仲裁化验。"
+        ],
+        [
+          "The party whose result is outside the agreed tolerance should bear the testing cost.",
+          "检测结果超出约定误差范围的一方应承担检测费用。"
+        ],
+        [
+          "The undisputed portion may be paid once all other documents are verified.",
+          "其他单据核实无误后，无争议部分可以先行支付。"
+        ],
+        [
+          "Let's record the procedure, deadline and payment trigger in writing.",
+          "我们把程序、期限和付款触发条件书面记录下来。"
+        ]
+      ]
+    },
+    {
+      "no": 10,
+      "name": "Five Dictation Items 五句听写",
+      "minutes": 4,
+      "items": [
+        "Please retain one sealed sample for independent testing.",
+        "The net weight must be supported by a valid weighbridge ticket.",
+        "Any assay dispute must follow the contract procedure.",
+        "The payment instruction requires dual approval.",
+        "The driver must sign the cargo handover record."
+      ],
+      "answers": "1 请保留一份封存样用于独立检测。2 净重必须有有效地磅单支持。3 任何化验争议都必须按合同程序处理。4 付款指令需要双重审批。5 司机必须签署货物交接记录。"
+    },
+    {
+      "no": 11,
+      "name": "Five Speaking Drills 五项口语",
+      "minutes": 4,
+      "items": [
+        [
+          "Explain why a representative sample matters.",
+          "解释代表性样品为什么重要。"
+        ],
+        [
+          "Describe how you would document a broken seal.",
+          "说明封条破损时如何记录。"
+        ],
+        [
+          "Ask the seller to clarify the moisture basis.",
+          "要求卖方澄清水分计算口径。"
+        ],
+        [
+          "Propose a fair referee assay procedure.",
+          "提出公平的仲裁化验程序。"
+        ],
+        [
+          "State the conditions required before payment release.",
+          "说明付款放行前必须满足的条件。"
+        ]
+      ]
+    },
+    {
+      "no": 12,
+      "name": "Review 复习",
+      "minutes": 2,
+      "items": [
+        "sample → seal → register → dispatch",
+        "gross weight → tare → net weight",
+        "wet basis ≠ dry basis",
+        "assay dispute → retained sample → referee assay",
+        "verified documents → approval → payment release"
+      ],
+      "note": "闭卷复述五条流程；任何一步缺少记录，都可能破坏证据链。"
+    },
+    {
+      "no": 13,
+      "name": "Work Statement 工作陈述",
+      "minutes": 3,
+      "text": [
+        [
+          "Today I coordinated the inspection and checked the sampling records.",
+          "今天我协调了验货，并检查了取样记录。"
+        ],
+        [
+          "We identified a grade discrepancy and preserved the sealed samples.",
+          "我们发现品位差异，并保留了封存样品。"
+        ],
+        [
+          "Payment remains subject to independent testing and document verification.",
+          "付款仍以独立检测和单据核验为前提。"
+        ],
+        [
+          "The logistics team received the cargo under a signed handover record.",
+          "物流团队依据签字交接记录接收了货物。"
+        ]
+      ]
+    },
+    {
+      "no": 14,
+      "name": "Operational Checklist 执行清单",
+      "minutes": 3,
+      "items": [
+        "合同是否写明取样、制样、化验方法和允许误差？",
+        "双方是否见证取样并分别留样？",
+        "样品编号、封条号、签名和照片是否完整？",
+        "湿重、皮重、净重及水分口径是否一致？",
+        "化验争议是否有独立复检机制和时限？",
+        "付款审批是否与验货、单据核验分离？",
+        "押运、车辆、司机、交接时间和封条是否登记？",
+        "出口与海关文件是否与实际货物一致？"
+      ]
+    }
+  ],
+  "disclaimer": "Training material only. Use the applicable contract, Rwandan laws and competent authority requirements for actual transactions."
+}
