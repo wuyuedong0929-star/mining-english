@@ -1,0 +1,169 @@
+{
+  "day": 50,
+  "date": "2026-12-17",
+  "title": "矿石交付前的文件核验、运输交接与付款条件控制",
+  "duration_minutes": 70,
+  "language": "English-Chinese",
+  "modules": [
+    {
+      "n": 1,
+      "name": "Pronunciation 发音",
+      "items": [
+        "assay /əˈseɪ/ — 化验；重音在第二音节",
+        "consignment /kənˈsaɪnmənt/ — 一批托运货物",
+        "clearance /ˈklɪərəns/ — 清关；注意开头辅音群",
+        "seal /siːl/ — 封条；长元音 /iː/",
+        "weighbridge /ˈweɪbrɪdʒ/ — 地磅"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "10 Core Words 十个核心词",
+      "items": [
+        "delivery note — 送货单",
+        "weighbridge ticket — 地磅单",
+        "export declaration — 出口申报单",
+        "certificate of origin — 原产地证书",
+        "chain of custody — 监管链／交接记录",
+        "seal number — 封条编号",
+        "gross weight — 毛重",
+        "tare weight — 皮重",
+        "net weight — 净重",
+        "release condition — 放行条件"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "10 Business Sentences 十个商务句",
+      "items": [
+        "Please match the delivery note against the purchase order. — 请将送货单与采购订单核对。",
+        "Record the gross, tare and net weights separately. — 请分别记录毛重、皮重和净重。",
+        "Do not break the seal before the inspection is authorised. — 未获检验授权前不得拆封。",
+        "Please provide the original export declaration. — 请提供出口申报单原件。",
+        "The seal number must appear on every handover record. — 每份交接记录都必须注明封条编号。",
+        "We will release payment only after document verification. — 只有文件核验通过后我们才放款。",
+        "Any discrepancy must be reported before the truck leaves. — 任何差异必须在卡车离场前报告。",
+        "Please take time-stamped photos of the loaded bags. — 请拍摄带时间记录的装袋照片。",
+        "The driver must sign the custody transfer form. — 司机必须签署监管责任交接表。",
+        "We need written confirmation from the clearing agent. — 我们需要清关代理的书面确认。"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "Numbers 数字与重量",
+      "items": [
+        "1.250 tonnes — one point two five zero tonnes — 1.250吨",
+        "Gross 1,280 kg; tare 320 kg; net 960 kg. — 毛重1280公斤；皮重320公斤；净重960公斤。",
+        "Difference: 12 kg, approximately 1.25% of net weight. — 差异12公斤，约为净重的1.25%。",
+        "Read every digit of the seal number aloud and have a second person verify it. — 大声读出封条编号每一位数字，并由第二人复核。"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Shadowing 跟读",
+      "items": [
+        "First, verify the truck registration and driver identity. — 首先核验车辆登记信息和司机身份。",
+        "Next, compare the seal number with the loading report. — 接着将封条编号与装车报告核对。",
+        "Finally, obtain signatures before the vehicle departs. — 最后在车辆离场前取得签字。",
+        "练习：每句先慢速跟读三遍，再按正常商务语速复述。"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Small Talk 商务寒暄",
+      "items": [
+        "How was the road condition from the mine site today? — 今天从矿点过来的路况怎么样？",
+        "Has the inspection team completed the document check? — 检验团队完成文件核查了吗？",
+        "Let us resolve the paperwork before the truck departs. — 我们先把文件问题解决，再让车辆离场。"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "Mining Operations 矿业业务",
+      "items": [
+        "Weigh each lot separately and link it to its batch number. — 每批矿石单独称重，并关联批次编号。",
+        "Take representative samples in accordance with the agreed sampling procedure. — 按照约定取样程序采集代表性样品。",
+        "Record sample IDs, seal numbers, date, time and witnesses. — 记录样品编号、封条编号、日期、时间和见证人。",
+        "A provisional assay is not the final settlement result. — 暂定化验结果不是最终结算结果。"
+      ]
+    },
+    {
+      "n": 8,
+      "name": "Security & Customs 押运与海关",
+      "items": [
+        "Confirm the approved route and authorised stops before dispatch. — 发车前确认批准路线和授权停靠点。",
+        "The driver must not transfer the cargo to another vehicle without written approval. — 未经书面批准，司机不得将货物转交其他车辆。",
+        "Keep copies of the export declaration, invoice and packing list with the shipment. — 随货保存出口申报单、发票和装箱单副本。",
+        "Report delays, route changes or seal damage immediately. — 发生延误、路线变更或封条损坏时立即报告。"
+      ]
+    },
+    {
+      "n": 9,
+      "name": "15-minute Role-play 角色扮演",
+      "items": [
+        "Buyer: The net weight on the ticket differs from the loading report. — 买方：地磅单净重与装车报告不一致。",
+        "Seller: We can arrange a joint re-weighing before dispatch. — 卖方：我们可以在发车前安排双方共同复磅。",
+        "Buyer: Please keep the cargo sealed until both parties sign the discrepancy report. — 买方：双方签署差异报告前，请保持货物封存。",
+        "Seller: Agreed. We will attach the new ticket and photographs to the file. — 卖方：同意，我们会将新地磅单和照片附入档案。",
+        "Buyer: Payment will follow the contract after the required documents are verified. — 买方：所需文件核验通过后，我们将按合同付款。",
+        "练习安排：买卖双方各演练两轮；第三轮加入封条编号不一致和司机等待费用争议。"
+      ]
+    },
+    {
+      "n": 10,
+      "name": "Dictation 听写五句",
+      "items": [
+        "The seal number must match the loading report. — 封条编号必须与装车报告一致。",
+        "Please issue a corrected weighbridge ticket. — 请重新出具更正后的地磅单。",
+        "The shipment is on hold pending customs clearance. — 货物因等待海关放行而暂缓发运。",
+        "Both parties must sign the handover record. — 双方必须签署交接记录。",
+        "Payment is subject to document verification. — 付款以文件核验通过为条件。"
+      ]
+    },
+    {
+      "n": 11,
+      "name": "Speaking 五项口语",
+      "items": [
+        "Explain the difference between gross, tare and net weight. — 解释毛重、皮重和净重的区别。",
+        "Describe how you verify a seal before dispatch. — 描述发车前如何核验封条。",
+        "Tell the driver what to do if the route is blocked. — 告诉司机道路受阻时应怎么做。",
+        "Explain why a provisional assay cannot trigger final payment. — 解释为什么暂定化验结果不能触发最终付款。",
+        "Request missing customs documents politely but firmly. — 礼貌而坚定地催要缺失的海关文件。"
+      ]
+    },
+    {
+      "n": 12,
+      "name": "Review 复习",
+      "items": [
+        "delivery note = 送货单；weighbridge ticket = 地磅单。",
+        "chain of custody = 监管链；seal number = 封条编号。",
+        "release condition = 放行条件；document verification = 文件核验。",
+        "复述流程：称重—取样—封存—文件核验—交接签字—按合同放款。"
+      ]
+    },
+    {
+      "n": 13,
+      "name": "Work Statement 工作陈述",
+      "items": [
+        "Before dispatch, our team verifies the purchase order, delivery note, weight tickets and export documents. — 发运前，我们团队核验采购订单、送货单、地磅单和出口文件。",
+        "We record the seal number and maintain a signed chain-of-custody record at every handover. — 我们记录封条编号，并在每次交接时保留签字监管链记录。",
+        "Any discrepancy places the shipment on hold until it is documented and resolved. — 任何差异都会导致货物暂缓放行，直至完成记录并解决。",
+        "Payment is released only in accordance with the contract and approved controls. — 付款仅依据合同及获批控制程序放行。"
+      ]
+    },
+    {
+      "n": 14,
+      "name": "Checklist 检查清单",
+      "items": [
+        "核对采购订单、送货单和批次编号。",
+        "复核毛重、皮重、净重及地磅设备记录。",
+        "核对取样记录、样品编号和封样状态。",
+        "核对封条编号、车辆登记和司机身份。",
+        "检查出口申报、发票、装箱单及原产地文件（如适用）。",
+        "确认路线、押运安排、授权停靠点和紧急联系人。",
+        "完成双方交接签字、照片归档和差异报告。",
+        "确认合同付款条件满足后再发起付款审批。"
+      ]
+    }
+  ]
+}
