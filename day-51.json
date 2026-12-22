@@ -1,0 +1,615 @@
+{
+  "day": 51,
+  "date": "2026-12-22",
+  "title": "货代运费谈判：全包价、免费期、延误责任与货运保险",
+  "english": "Freight rate negotiation: all-in rates, free time, delay liability and cargo insurance",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "english": "Say ten freight and insurance terms clearly, with the stress in the right place.",
+      "hint": "5分钟。每个词先慢读三遍，再正常读两遍。中文后面附音标和重音提示，先把重音读对，再求速度。",
+      "lines": [
+        [
+          "freight quotation",
+          "运费报价｜freight /freɪt/，gh 不发音；quotation /kwəʊˈteɪʃn/"
+        ],
+        [
+          "demurrage charge",
+          "滞港费｜demurrage /dɪˈmʌrɪdʒ/，重音在第二音节"
+        ],
+        [
+          "detention charge",
+          "滞箱费｜detention /dɪˈtenʃn/，重音在第二音节"
+        ],
+        [
+          "free days",
+          "免费天数｜/friː deɪz/，free 的长元音要拉开"
+        ],
+        [
+          "fuel surcharge",
+          "燃油附加费｜surcharge /ˈsɜːtʃɑːdʒ/，重音在第一音节"
+        ],
+        [
+          "insurance premium",
+          "保险费｜/ɪnˈʃʊərəns ˈpriːmiəm/"
+        ],
+        [
+          "deductible",
+          "免赔额｜/dɪˈdʌktəbl/，重音在第二音节"
+        ],
+        [
+          "vessel cut-off",
+          "截载时间（错过就赶不上这班船）｜vessel /ˈvesl/"
+        ],
+        [
+          "liability",
+          "责任｜/ˌlaɪəˈbɪləti/，主重音在 bil"
+        ],
+        [
+          "subcontractor",
+          "分包商｜/ˌsʌbkənˈtræktə/，主重音在 trac"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心词｜Ten key terms",
+      "english": "Understand ten terms that decide the real cost of a shipment.",
+      "hint": "6分钟。先遮住中文说意思，再用每个词说一个短句。滞港费和滞箱费的口径各船公司可能不同，以合同定义为准。",
+      "lines": [
+        [
+          "freight forwarder",
+          "货运代理（货代）：替货主订舱、订车、办单证，自己不一定有车有船"
+        ],
+        [
+          "all-in rate",
+          "全包价：约定的费用都已包含在内的价格"
+        ],
+        [
+          "exclusions",
+          "不含项目：报价里没有包括、可能另外收费的内容"
+        ],
+        [
+          "rate validity",
+          "报价有效期"
+        ],
+        [
+          "free time",
+          "免费期：不收滞港费或滞箱费的天数"
+        ],
+        [
+          "demurrage",
+          "滞港费：重箱在码头内停留超过免费期产生的费用"
+        ],
+        [
+          "detention",
+          "滞箱费：集装箱在码头外占用超过免费期产生的费用"
+        ],
+        [
+          "truck waiting charge",
+          "压车费：车辆等待装卸或放行超过约定时间的费用"
+        ],
+        [
+          "cargo insurance",
+          "货运保险"
+        ],
+        [
+          "notice of claim",
+          "索赔通知：发生损失后，向承运人或保险公司发出的书面通知"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心句｜Ten core sentences",
+      "english": "Ask for a full price, set limits on extra charges, and confirm everything in writing.",
+      "hint": "8分钟。每句读三遍：第一遍看英文，第二遍只看中文说英文，第三遍加上手势和停顿，像坐在对方面前一样说。",
+      "lines": [
+        [
+          "Please send me an all-in rate with a list of exclusions.",
+          "请给我一个全包价，并列出不含的项目。"
+        ],
+        [
+          "How long is this quotation valid?",
+          "这份报价的有效期是多久？"
+        ],
+        [
+          "We need fourteen free days at the port, not seven.",
+          "我们在港口需要14天免费期，不是7天。"
+        ],
+        [
+          "Please define demurrage and detention clearly in the contract.",
+          "请在合同里把滞港费和滞箱费定义清楚。"
+        ],
+        [
+          "We will not pay for delays caused by your subcontractor.",
+          "你方分包商造成的延误，费用我们不承担。"
+        ],
+        [
+          "Any extra charge needs our written approval in advance.",
+          "任何额外费用都必须事先得到我们的书面批准。"
+        ],
+        [
+          "Please send us the truck and driver details one day before loading.",
+          "请在装车前一天把车辆和司机信息发给我们。"
+        ],
+        [
+          "What does the insurance cover, and what does it exclude?",
+          "这份保险保什么，不保什么？"
+        ],
+        [
+          "We can pay thirty percent at loading and the balance against the bill of lading copy.",
+          "我们可以装车时付30%，余款凭提单副本支付。"
+        ],
+        [
+          "Let me confirm in writing what we agreed today.",
+          "我把今天谈定的内容书面确认一下。"
+        ]
+      ]
+    },
+    {
+      "title": "数字训练｜Numbers and cost comparison",
+      "english": "Compare two quotations and calculate port charges and insurance out loud.",
+      "hint": "5分钟。以下数字全部是教学假设，不是市场报价。先自己算，再开口读。6,600 读作 six thousand six hundred，0.25% 读作 zero point two five percent。",
+      "lines": [
+        [
+          "Quote A is 6,600 US dollars per container, all-in.",
+          "报价A：每个集装箱6,600美元，全包。（教学假设）"
+        ],
+        [
+          "Quote B is 6,150 dollars, plus 380 for terminal handling and 120 for documents.",
+          "报价B：6,150美元，另加码头操作费380美元、单证费120美元。（教学假设）"
+        ],
+        [
+          "So Quote B comes to 6,650 dollars, which is 50 dollars more than Quote A.",
+          "所以报价B合计6,650美元，比报价A贵50美元。（教学假设）"
+        ],
+        [
+          "With 22 tonnes in the container, Quote A works out at 300 dollars per tonne.",
+          "按一箱装22吨计算，报价A折合每吨300美元。（教学假设）"
+        ],
+        [
+          "The container stayed at the port for 12 days, and we had 7 free days.",
+          "集装箱在港口停了12天，我们有7天免费期。（教学假设）"
+        ],
+        [
+          "That leaves 5 chargeable days at 40 dollars a day, so the demurrage is 200 dollars.",
+          "还剩5天要收费，每天40美元，滞港费共200美元。（教学假设）"
+        ],
+        [
+          "The cargo is worth 480,000 dollars, so we insure it for 110 percent, or 528,000 dollars.",
+          "货值48万美元，我们按110%投保，保额52.8万美元。（教学假设）"
+        ],
+        [
+          "At a rate of 0.25 percent, the premium is 1,320 dollars.",
+          "保险费率0.25%，保险费为1,320美元。（教学假设）"
+        ]
+      ]
+    },
+    {
+      "title": "影子跟读｜Shadowing",
+      "english": "Speak in smooth, connected sentences during a rate discussion.",
+      "hint": "5分钟。把七句当成一段话。第一轮逐句跟读，第二轮晚半秒跟读，第三轮脱稿说大意。重读 total cost、risk、charge。",
+      "lines": [
+        [
+          "Thank you for the quotation. I have three questions before we compare rates.",
+          "谢谢你的报价。比较价格之前，我有三个问题。"
+        ],
+        [
+          "First, is terminal handling included, or is it a separate charge?",
+          "第一，码头操作费包含在内，还是另外收？"
+        ],
+        [
+          "Second, how many free days do we get at the port?",
+          "第二，我们在港口有几天免费期？"
+        ],
+        [
+          "Third, who pays if your truck arrives late and we miss the vessel?",
+          "第三，如果你们的车迟到，我们没赶上船，费用谁付？"
+        ],
+        [
+          "We are not looking for the lowest price. We are looking for the lowest total cost.",
+          "我们找的不是最低报价，而是最低总成本。"
+        ],
+        [
+          "If the delay is yours, the charge is yours. If the delay is ours, we will pay.",
+          "延误是你方造成的，费用归你方；是我方造成的，我们付。"
+        ],
+        [
+          "Please put that in the contract, so we do not argue about it later.",
+          "请把这一条写进合同，免得以后争执。"
+        ]
+      ]
+    },
+    {
+      "title": "商务寒暄｜Small talk",
+      "english": "Open a year-end meeting politely, then move to business.",
+      "hint": "3分钟。一人分饰两角。寒暄控制在一分钟内，最后一句自然转入正题。",
+      "lines": [
+        [
+          "Good to see you again. How is business before the holidays?",
+          "很高兴又见到你。节前生意怎么样？"
+        ],
+        [
+          "Very busy. Everyone wants to ship before the end of the year.",
+          "非常忙，大家都想赶在年底前发货。"
+        ],
+        [
+          "Same here. Are your drivers getting any time off this week?",
+          "我们也一样。你们的司机这周能休息几天吗？"
+        ],
+        [
+          "A few of them. We are running a smaller team until January.",
+          "有几个人休息。一月之前我们人手会少一些。"
+        ],
+        [
+          "That is good to know. It helps us plan our loading dates.",
+          "知道这个很有用，方便我们安排装车日期。"
+        ],
+        [
+          "Shall we sit down and go through the numbers?",
+          "我们坐下来过一遍数字吧？"
+        ]
+      ]
+    },
+    {
+      "title": "矿业业务｜Trade terms, packing and insurance",
+      "english": "Explain who arranges freight and insurance, and what the policy does not cover.",
+      "hint": "5分钟。重点分清 FCA 和 CIP 谁订运输、谁买保险。真实业务以合同、保单原文和适用的贸易术语版本为准。",
+      "lines": [
+        [
+          "Under our FCA sale, we clear the cargo for export and hand it to the buyer's carrier.",
+          "按FCA条款销售时，我们办理出口清关，并把货交给买方指定的承运人。"
+        ],
+        [
+          "Under a CIP sale, we pay the freight and the insurance to the named destination.",
+          "按CIP条款销售时，我们支付到指定目的地的运费和保险费。"
+        ],
+        [
+          "Under Incoterms 2020, CIP normally requires wide cover, known as Clauses A.",
+          "按2020版国际贸易术语解释通则，CIP通常要求投保范围较宽的A条款。"
+        ],
+        [
+          "Even wide cover normally excludes losses caused by delay.",
+          "即使是范围较宽的保险，通常也不赔延误造成的损失。"
+        ],
+        [
+          "Ordinary loss in weight is also excluded, so good weight and moisture records matter.",
+          "正常的重量损耗也不在承保范围内，所以重量和水分记录很重要。"
+        ],
+        [
+          "If the packing is not suitable, the insurer may refuse the claim.",
+          "如果包装不合适，保险公司可能拒赔。"
+        ],
+        [
+          "We book the truck only when the lot is ready and the export papers are complete.",
+          "只有货物备好、出口文件齐全，我们才订车。"
+        ],
+        [
+          "Please confirm the maximum payload for this route before we plan the loading.",
+          "在我们安排装载之前，请确认这条路线的最大载重。"
+        ]
+      ]
+    },
+    {
+      "title": "押运与海关｜Transport, escort and customs",
+      "english": "Give clear instructions on permits, seals, tracking and breakdowns.",
+      "hint": "5分钟。用平稳、坚定的语气读，像给承运人开发车前短会。路线为教学情景，实际要求以主管部门和海关的最新规定为准。",
+      "lines": [
+        [
+          "The mineral export permit is issued by the Rwanda Mines, Petroleum and Gas Board.",
+          "矿产品出口许可由卢旺达矿业、石油与天然气局（RMB）签发。"
+        ],
+        [
+          "No truck leaves our warehouse until the export permit and the customs entry are approved.",
+          "出口许可和海关申报获批之前，任何车辆都不得离开我们的仓库。"
+        ],
+        [
+          "In this exercise, the truck crosses at Rusumo and continues to the port of Dar es Salaam.",
+          "本练习中，卡车从鲁苏莫口岸过境，继续开往达累斯萨拉姆港。（教学情景）"
+        ],
+        [
+          "The driver must check the seal at every stop and report its number and condition.",
+          "司机每次停车都必须检查封条，并报告编号和状态。"
+        ],
+        [
+          "If a tracking device is fitted, only an authorised officer may remove it.",
+          "如果装有追踪设备，只有获授权的人员才能拆除。"
+        ],
+        [
+          "Please do not change the truck or the driver without our written consent.",
+          "未经我们书面同意，请不要更换车辆或司机。"
+        ],
+        [
+          "If the truck breaks down, call us first, stay with the cargo and wait for instructions.",
+          "如果车辆抛锚，先给我们打电话，守住货物，等待指示。"
+        ],
+        [
+          "If any drum is damaged, write it on the delivery receipt before you sign.",
+          "如果有桶破损，签字前先在收货单上注明。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟角色扮演｜Pressure role-play",
+      "english": "Hold your position under time pressure and trade every concession for something in return.",
+      "hint": "15分钟。前5分钟照读，中间5分钟只看中文说英文，最后5分钟互换角色并脱稿。情景：你是基加利一家矿产品出口公司的商务经理，货代要你今天就签。人物和数字均为教学假设。",
+      "lines": [
+        [
+          "Forwarder: This rate is only valid until five o'clock today.",
+          "货代：这个价格只到今天下午五点有效。"
+        ],
+        [
+          "You: I understand the time pressure, but I cannot sign a rate I have not checked.",
+          "你：我理解时间很紧，但没核对过的价格我不能签。"
+        ],
+        [
+          "Forwarder: It is the lowest rate in the market. What is there to check?",
+          "货代：这是市场最低价，还有什么要核对的？"
+        ],
+        [
+          "You: Your price leaves out terminal handling and documents. With those, it is fifty dollars higher than the other offer.",
+          "你：你的报价没含码头操作费和单证费。加上之后，比另一家贵50美元。（教学假设）"
+        ],
+        [
+          "Forwarder: Fine, I can include them, but then you only get seven free days.",
+          "货代：行，我可以包进去，但免费期就只有7天。"
+        ],
+        [
+          "You: Seven days is too tight during the holiday season. We need fourteen.",
+          "你：节假日期间7天太紧了，我们需要14天。"
+        ],
+        [
+          "Forwarder: The shipping line sets the free days, not me.",
+          "货代：免费期是船公司定的，不是我定的。"
+        ],
+        [
+          "You: Then please ask the line in writing today, and send me their reply.",
+          "你：那请你今天书面问船公司，并把他们的回复发给我。"
+        ],
+        [
+          "Forwarder: And if the container is delayed, all charges are for your account.",
+          "货代：还有，如果集装箱延误，所有费用由你方承担。"
+        ],
+        [
+          "You: Only if we cause the delay. If your truck is late, the charges are for your account.",
+          "你：只有我方造成的延误才归我方。如果是你的车迟到，费用归你方。"
+        ],
+        [
+          "Forwarder: My subcontractor had a breakdown last month. That was not my fault.",
+          "货代：上个月是我的分包商车坏了，那不是我的错。"
+        ],
+        [
+          "You: You chose the subcontractor, so you manage that risk. We need a replacement truck within twenty-four hours.",
+          "你：分包商是你选的，这个风险就由你管。我们要求24小时内换车。"
+        ],
+        [
+          "Forwarder: I also need full payment before loading.",
+          "货代：另外，装车前我要收全款。"
+        ],
+        [
+          "You: We can pay thirty percent at loading and seventy percent against the bill of lading copy.",
+          "你：我们可以装车时付30%，凭提单副本付70%。"
+        ],
+        [
+          "Forwarder: My cash flow is tight. Make it fifty percent.",
+          "货代：我资金紧张，先付50%吧。"
+        ],
+        [
+          "You: If you give us fourteen free days, I can take forty percent to my management.",
+          "你：如果你给我们14天免费期，我可以向管理层申请先付40%。"
+        ],
+        [
+          "Forwarder: One more thing. If we describe the cargo as general goods, the rate will be lower.",
+          "货代：还有一点，如果把货物写成普通货物，运费会更低。"
+        ],
+        [
+          "You: No. The description must match the export permit and the customs entry. That point is not negotiable.",
+          "你：不行。货物描述必须和出口许可、海关申报一致，这一点没有商量余地。"
+        ],
+        [
+          "Forwarder: All right. What do you need from me to close this?",
+          "货代：好吧。要谈成，你还需要我提供什么？"
+        ],
+        [
+          "You: A revised quotation by ten tomorrow morning, with the all-in rate, the free days and the delay clause.",
+          "你：明早十点前给我一份修改后的报价，写明全包价、免费天数和延误责任条款。"
+        ],
+        [
+          "Forwarder: And if I send it on time?",
+          "货代：如果我按时发给你呢？"
+        ],
+        [
+          "You: Then I will recommend your offer to my management tomorrow afternoon.",
+          "你：那我明天下午就向管理层推荐你的方案。"
+        ]
+      ]
+    },
+    {
+      "title": "五句听写｜Dictation",
+      "english": "Write down five short sentences, then check every number and small word.",
+      "hint": "4分钟。请搭档朗读或自己录音后听写，每句听两遍。写完再对照原文，重点检查 the、for、in 和复数 s。",
+      "lines": [
+        [
+          "The rate includes terminal handling and documents.",
+          "这个价格包含码头操作费和单证费。"
+        ],
+        [
+          "We have fourteen free days from the date of gate-in.",
+          "从集装箱进港当天起，我们有14天免费期。"
+        ],
+        [
+          "The carrier must replace the truck within twenty-four hours.",
+          "承运人必须在24小时内换车。"
+        ],
+        [
+          "The policy does not cover losses caused by delay.",
+          "保单不保延误造成的损失。"
+        ],
+        [
+          "Please confirm all extra charges in writing before Friday.",
+          "请在周五前书面确认所有额外费用。"
+        ]
+      ]
+    },
+    {
+      "title": "五题口语｜Speaking",
+      "english": "Answer five questions in two or three sentences each, without reading.",
+      "hint": "4分钟。先自己回答30秒，再看示范。示范不用背，能说出两个关键词就算过关。",
+      "lines": [
+        [
+          "Question 1: What is the difference between demurrage and detention?",
+          "问题1：滞港费和滞箱费有什么区别？"
+        ],
+        [
+          "Model: Demurrage is for a loaded container that stays too long inside the port. Detention is for a container that is kept too long outside the port.",
+          "示范：滞港费针对重箱在港内停留太久，滞箱费针对集装箱在港外占用太久。"
+        ],
+        [
+          "Question 2: Why is the lowest quotation not always the cheapest?",
+          "问题2：为什么最低报价不一定最便宜？"
+        ],
+        [
+          "Model: It may leave out handling, documents or free days. I compare the total cost, not the first number I see.",
+          "示范：它可能没含操作费、单证费或免费天数。我比较的是总成本，不是第一眼看到的数字。"
+        ],
+        [
+          "Question 3: The forwarder misses the vessel. What do you say?",
+          "问题3：货代没赶上船，你怎么说？"
+        ],
+        [
+          "Model: Please tell me the next sailing, the extra cost and who will pay it. I need your answer in writing today.",
+          "示范：请告诉我下一班船期、额外费用和由谁承担。我今天就要书面答复。"
+        ],
+        [
+          "Question 4: Someone asks you to change the cargo description. How do you answer?",
+          "问题4：有人要你改货物描述，你怎么回答？"
+        ],
+        [
+          "Model: I cannot do that. The description must be true and must match the permit and the customs entry.",
+          "示范：我不能这么做。描述必须真实，并与许可和海关申报一致。"
+        ],
+        [
+          "Question 5: Two drums arrive damaged. What do you do first?",
+          "问题5：到货时有两个桶破损，你先做什么？"
+        ],
+        [
+          "Model: I write the damage on the delivery receipt, take photos, and notify the carrier and the insurer in writing at once.",
+          "示范：我在收货单上注明破损，拍照，并立即书面通知承运人和保险公司。"
+        ]
+      ]
+    },
+    {
+      "title": "复习｜Review",
+      "english": "Connect recent lessons with today's freight negotiation.",
+      "hint": "2分钟。前三句来自最近三课，后四句是今天的要点。遮住英文，看中文说出来。",
+      "lines": [
+        [
+          "The transporter must sign for every handover.",
+          "承运人必须为每次交接签字。（复习 Day 48）"
+        ],
+        [
+          "Payment will remain on hold until the discrepancy is resolved.",
+          "差异解决前，付款继续暂停。（复习 Day 49）"
+        ],
+        [
+          "The seal number must match the loading report.",
+          "封条编号必须与装车报告一致。（复习 Day 50）"
+        ],
+        [
+          "Compare the total cost, not the headline price.",
+          "比较总成本，不要只看表面报价。（今日要点）"
+        ],
+        [
+          "If you give something, ask for something in return.",
+          "让一步，就要换回一样东西。（今日要点）"
+        ],
+        [
+          "Whoever causes the delay pays for the delay.",
+          "谁造成延误，谁承担费用。（今日要点）"
+        ],
+        [
+          "Insurance does not replace a clear delay clause.",
+          "保险代替不了清楚的延误责任条款。（今日要点）"
+        ]
+      ]
+    },
+    {
+      "title": "工作陈述｜Workplace briefing",
+      "english": "Give a two-minute update to management with a clear recommendation.",
+      "hint": "2分钟。按“比较、结果、建议、备选、风险、请求”的顺序说。计时录音，控制在两分钟内。数字为教学假设。",
+      "lines": [
+        [
+          "Good morning. This is a short update on our freight contract.",
+          "早上好，我简要汇报一下运输合同的进展。"
+        ],
+        [
+          "We compared two quotations for one container from Kigali to the destination port.",
+          "我们比较了从基加利到目的港一个集装箱的两份报价。"
+        ],
+        [
+          "Quote B looked cheaper, but with all charges added it was fifty dollars higher than Quote A.",
+          "报价B看起来便宜，但加上全部费用后比报价A贵50美元。（教学假设）"
+        ],
+        [
+          "After our meeting, Forwarder B agreed to include those charges in the rate.",
+          "会谈之后，货代B同意把这些费用包含在报价内。"
+        ],
+        [
+          "I recommend Forwarder B only if the revised quotation confirms the all-in rate, fourteen free days and a clear delay clause.",
+          "只有修改后的报价确认了全包价、14天免费期和明确的延误条款，我才推荐货代B。"
+        ],
+        [
+          "If it does not, Quote A is our backup.",
+          "如果没有确认，报价A就是我们的备选。"
+        ],
+        [
+          "Please also note that our cargo insurance does not cover losses caused by delay.",
+          "另外请注意，我们的货运保险不保延误造成的损失。"
+        ],
+        [
+          "I need your decision by Thursday so that we can book the truck.",
+          "我需要您在周四前决定，这样我们才能订车。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "english": "Check what you can do now, and what a safe freight contract needs.",
+      "hint": "1分钟。能不看稿说出来就打勾，说不出来的明天先复习那一句。",
+      "lines": [
+        [
+          "I compare quotations on total cost.",
+          "我按总成本比较报价。"
+        ],
+        [
+          "I check the exclusions, the validity date and the free days.",
+          "我会核对不含项目、有效期和免费天数。"
+        ],
+        [
+          "The contract says who pays for each type of delay.",
+          "合同写明了每类延误由谁付费。"
+        ],
+        [
+          "Extra charges need our written approval first.",
+          "额外费用必须先得到我们的书面批准。"
+        ],
+        [
+          "The cargo description matches the export permit and the customs entry.",
+          "货物描述与出口许可、海关申报一致。"
+        ],
+        [
+          "The insured value, the cover and the exclusions are confirmed in writing.",
+          "保额、承保范围和除外责任都有书面确认。"
+        ],
+        [
+          "I can explain demurrage and detention without my notes.",
+          "我能不看笔记讲清滞港费和滞箱费。"
+        ],
+        [
+          "I can give the two-minute briefing in English.",
+          "我能用英语完成两分钟汇报。"
+        ]
+      ]
+    }
+  ]
+}
