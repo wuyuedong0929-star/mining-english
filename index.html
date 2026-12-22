@@ -91,9 +91,14 @@ function renderLine(pair, index, dictation) {
   const item = element('li', 'line');
   const text = element(dictation ? 'details' : 'div');
   if (dictation) text.append(element('summary', '', '查看句子 ' + (index + 1)));
-  const englishText = element('p', 'en', english);
-  englishText.lang = 'en';
-  text.append(englishText, element('p', 'zh', chinese));
+  if (english) {
+    const englishText = element('p', 'en', english);
+    englishText.lang = 'en';
+    text.append(englishText);
+  }
+  if (chinese) text.append(element('p', 'zh', chinese));
+  item.append(text);
+  if (!english) return item;
   const controls = element('div', 'controls');
   for (const [label, rate] of [['正常 1.0×', 1], ['慢速 0.72×', 0.72]]) {
     const button = element('button', 'btn', label);
@@ -104,7 +109,7 @@ function renderLine(pair, index, dictation) {
     button.addEventListener('click', () => speak(english, rate, button));
     controls.append(button);
   }
-  item.append(text, controls);
+  item.append(controls);
   return item;
 }
 async function readJson(path) {
@@ -112,14 +117,45 @@ async function readJson(path) {
   if (!response.ok) throw new Error('HTTP ' + response.status);
   return response.json();
 }
+// 早期课程用过几种字段名，这里统一成 {title, english, hint, lines: [[英文, 中文], …]}。
+const HAN = /[\u3400-\u9fff]/;
+function toPair(entry) {
+  if (Array.isArray(entry)) {
+    if (entry.length === 4) return [entry[0] + ': ' + entry[2], entry[1] + '：' + entry[3]];
+    if (entry.length === 3) return [entry[0], entry[1] + ' ' + entry[2]];
+    return entry;
+  }
+  if (typeof entry === 'object') {
+    const at = entry.task.search(HAN);
+    return at < 0 ? [entry.task, entry.time] : [entry.task.slice(0, at).trim(), entry.time + '｜' + entry.task.slice(at)];
+  }
+  const cut = entry.lastIndexOf(' — ');
+  if (cut < 0) return HAN.test(entry) ? ['', entry] : [entry, ''];
+  const english = entry.slice(0, cut);
+  const chinese = entry.slice(cut + 3);
+  const phonetic = english.match(/^(.+?) (\/.+\/)$/);
+  return phonetic ? [phonetic[1], phonetic[2] + ' ' + chinese] : [english, chinese];
+}
+function normalizeModule(module) {
+  const lines = ['lines', 'items', 'text', 'dialogue', 'steps', 'rounds', 'model_lines', 'checklist', 'answers']
+    .flatMap(key => module[key] ?? []).map(toPair);
+  if (!lines.length) throw new Error('课程资料不完整');
+  return {
+    title: module.title ?? module.name.replace(/^\d+\. /, ''),
+    english: module.english,
+    hint: ['hint', 'scenario', 'practice', 'note'].map(key => module[key]).filter(Boolean).join(' '),
+    lines
+  };
+}
 function renderLesson(lesson) {
+  const modules = lesson.modules.map(normalizeModule);
   get('day').textContent = 'DAILY LESSON / DAY ' + lesson.day;
   get('title').textContent = lesson.title;
   get('subtitle').textContent = lesson.english;
-  get('meta').textContent = lesson.date + ' · 基加利课程日期 · ' + lesson.minutes + ' 分钟 · 14 个模块';
+  get('meta').textContent = lesson.date + ' · 基加利课程日期 · ' + (lesson.minutes ?? lesson.duration_minutes) + ' 分钟 · 14 个模块';
   document.title = 'Day ' + lesson.day + ' · ' + lesson.title + ' | 矿业商务英语';
   content.replaceChildren();
-  for (const [index, module] of lesson.modules.entries()) {
+  for (const [index, module] of modules.entries()) {
     const section = element('section', 'module');
     section.id = 'module-' + (index + 1);
     const heading = element('div', 'module-head');
@@ -130,7 +166,9 @@ function renderLesson(lesson) {
     heading.append(element('span', 'num', String(index + 1).padStart(2,'0')), labels);
     const list = element('ol', 'lines');
     list.append(...module.lines.map((pair, lineIndex) => renderLine(pair, lineIndex, index === 9)));
-    section.append(heading, element('p', 'hint', module.hint), list);
+    section.append(heading);
+    if (module.hint) section.append(element('p', 'hint', module.hint));
+    section.append(list);
     content.append(section);
     const link = element('a', '', module.title);
     link.href = '#' + section.id;
