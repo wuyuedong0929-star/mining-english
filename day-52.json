@@ -1,0 +1,623 @@
+{
+  "day": 52,
+  "date": "2026-12-23",
+  "title": "供应商预付款谈判：额度、担保、分批抵扣与交货缺口",
+  "english": "Supplier advance negotiation: limits, security, step-by-step recovery and delivery shortfalls",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "english": "Say ten advance-payment terms clearly, with the stress in the right place.",
+      "hint": "5分钟。每个词先慢读三遍，再正常读两遍。中文后面附音标和重音提示，先把重音读对，再求速度。",
+      "lines": [
+        [
+          "advance payment",
+          "预付款｜advance /ədˈvɑːns/，重音在第二音节"
+        ],
+        [
+          "collateral",
+          "担保物、抵押物｜/kəˈlætərəl/，重音在第二音节"
+        ],
+        [
+          "guarantee",
+          "担保、保证｜/ˌɡærənˈtiː/，主重音在最后一个音节"
+        ],
+        [
+          "tranche",
+          "（分批付款中的）一笔｜/trɑːnʃ/，只有一个音节"
+        ],
+        [
+          "instalment",
+          "分期款｜/ɪnˈstɔːlmənt/，重音在第二音节"
+        ],
+        [
+          "deduction",
+          "扣除、抵扣｜/dɪˈdʌkʃn/，重音在第二音节"
+        ],
+        [
+          "outstanding balance",
+          "未结余额｜outstanding /aʊtˈstændɪŋ/，重音在第二音节"
+        ],
+        [
+          "shortfall",
+          "短缺、缺口｜/ˈʃɔːtfɔːl/，重音在第一音节"
+        ],
+        [
+          "default",
+          "违约｜/dɪˈfɔːlt/，重音在第二音节，字母 l 不要漏"
+        ],
+        [
+          "beneficiary",
+          "收款人、受益人｜/ˌbenɪˈfɪʃəri/，主重音在 fi"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心词｜Ten key terms",
+      "english": "Understand ten terms that decide whether an advance is safe.",
+      "hint": "6分钟。先遮住中文说意思，再用每个词说一个短句。重点分清预付款和货款：预付款在交货前付出，风险在买方。",
+      "lines": [
+        [
+          "advance",
+          "预付款：交货之前先付给供应商的钱"
+        ],
+        [
+          "credit limit",
+          "信用额度：任何时候允许供应商欠我方的最高金额"
+        ],
+        [
+          "exposure",
+          "风险敞口：供应商一旦不交货，我方可能损失的金额"
+        ],
+        [
+          "tranche",
+          "分批付款中的一笔，满足条件才付下一笔"
+        ],
+        [
+          "condition precedent",
+          "先决条件：付款之前必须先满足的条件"
+        ],
+        [
+          "collateral",
+          "担保物：对方违约时可依法处置的资产"
+        ],
+        [
+          "personal guarantee",
+          "个人担保：由企业主个人承担还款责任"
+        ],
+        [
+          "repayment schedule",
+          "还款或抵扣计划"
+        ],
+        [
+          "delivery shortfall",
+          "交货缺口：实际交货量少于约定数量的部分"
+        ],
+        [
+          "event of default",
+          "违约事件：合同列明、触发收回预付款权利的情形"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心句｜Ten core sentences",
+      "english": "Limit the amount, set conditions, and agree how the advance is recovered.",
+      "hint": "8分钟。每句读三遍：第一遍看英文，第二遍只看中文说英文，第三遍加上停顿，像坐在供应商对面一样说。",
+      "lines": [
+        [
+          "What exactly will you use the advance for?",
+          "这笔预付款你具体打算用在什么地方？"
+        ],
+        [
+          "We can support you, but we need to limit our exposure.",
+          "我们可以支持你，但需要控制风险敞口。"
+        ],
+        [
+          "We will pay the advance in two tranches, not all at once.",
+          "预付款我们分两笔付，不一次付清。"
+        ],
+        [
+          "The second tranche depends on the first delivery.",
+          "第二笔取决于第一批交货情况。"
+        ],
+        [
+          "We will deduct a fixed amount from every tonne you deliver.",
+          "你每交一吨，我们就抵扣一笔固定金额。"
+        ],
+        [
+          "What security can you offer for this advance?",
+          "这笔预付款你能提供什么担保？"
+        ],
+        [
+          "We only pay into the company account named in the contract.",
+          "我们只付到合同里写明的公司账户。"
+        ],
+        [
+          "If you miss a delivery, we will stop all further advances.",
+          "如果你漏交一批货，我们就停止后续所有预付款。"
+        ],
+        [
+          "Please send us a weekly production update.",
+          "请每周给我们发一次生产进度。"
+        ],
+        [
+          "Both sides must sign the balance statement every month.",
+          "双方每个月都必须在余额对账单上签字。"
+        ]
+      ]
+    },
+    {
+      "title": "数字训练｜Numbers and advance balance",
+      "english": "Calculate the advance, the deduction and the remaining balance out loud.",
+      "hint": "5分钟。以下数字全部是教学假设，不是市场报价。先自己算，再开口读。60,000 读作 sixty thousand，注意和 sixteen 区分开。",
+      "lines": [
+        [
+          "The supplier plans to deliver ten tonnes a month at 20,000 US dollars per tonne.",
+          "供应商计划每月交货10吨，每吨20,000美元。（教学假设）"
+        ],
+        [
+          "So one month of supply is worth 200,000 dollars.",
+          "所以一个月的货值是20万美元。（教学假设）"
+        ],
+        [
+          "We agree to advance 60,000 dollars, which is 30 percent of one month's value.",
+          "我们同意预付6万美元，相当于一个月货值的30%。（教学假设）"
+        ],
+        [
+          "We deduct 3,000 dollars per tonne, so we recover the full advance over 20 tonnes.",
+          "每吨抵扣3,000美元，交满20吨就能全部收回预付款。（教学假设）"
+        ],
+        [
+          "The first tranche is 35,000 dollars, and the second is 25,000 dollars.",
+          "第一笔35,000美元，第二笔25,000美元。（教学假设）"
+        ],
+        [
+          "For the first five tonnes, the value is 100,000 dollars. We deduct 15,000 and pay 85,000.",
+          "第一批5吨货值10万美元，抵扣15,000美元，实付85,000美元。（教学假设）"
+        ],
+        [
+          "By the end of the month, only seven tonnes have arrived, so the shortfall is three tonnes.",
+          "到月底只到货7吨，缺口是3吨。（教学假设）"
+        ],
+        [
+          "We have paid both tranches and recovered 21,000 dollars, so 39,000 dollars is still outstanding.",
+          "两笔都已付出，已收回21,000美元，还有39,000美元未收回。（教学假设）"
+        ]
+      ]
+    },
+    {
+      "title": "影子跟读｜Shadowing",
+      "english": "Speak in smooth, connected sentences when you explain a payment condition.",
+      "hint": "5分钟。把七句当成一段话。第一轮逐句跟读，第二轮晚半秒跟读，第三轮脱稿说大意。重读 limit、delivery、deduct。",
+      "lines": [
+        [
+          "I understand why you need cash before the end of the year.",
+          "我理解你为什么年底前需要现金。"
+        ],
+        [
+          "We want to help you keep the mine working.",
+          "我们也希望帮你维持矿山运转。"
+        ],
+        [
+          "But an advance is a risk for us, so we need clear limits.",
+          "但预付款对我们来说是风险，所以要有明确的限额。"
+        ],
+        [
+          "We can pay the first part when the documents are signed.",
+          "文件签好后，我们可以付第一笔。"
+        ],
+        [
+          "We will pay the second part when the first delivery is accepted.",
+          "第一批货验收合格后，我们付第二笔。"
+        ],
+        [
+          "After that, we deduct a fixed amount from every tonne.",
+          "之后，我们从每吨货款里抵扣固定金额。"
+        ],
+        [
+          "That way, you get your cash, and we get our material.",
+          "这样，你拿到现金，我们拿到货。"
+        ]
+      ]
+    },
+    {
+      "title": "商务寒暄｜Small talk",
+      "english": "Open a visit to a supplier warmly, then move to the main point.",
+      "hint": "3分钟。一人分饰两角。寒暄控制在一分钟内，最后一句自然转入正题。",
+      "lines": [
+        [
+          "Thank you for coming all this way. How was the drive from Kigali?",
+          "谢谢你大老远过来。从基加利开车过来还顺利吗？"
+        ],
+        [
+          "It was fine, thank you. The hills are very green at this time of year.",
+          "很顺利，谢谢。这个季节山上很绿。"
+        ],
+        [
+          "Yes, but the rain makes our access road difficult.",
+          "是的，不过下雨让我们的进矿道路很难走。"
+        ],
+        [
+          "I noticed that. Will your team be working over the holidays?",
+          "我注意到了。节日期间你们的人还上班吗？"
+        ],
+        [
+          "We will close for two days and start again on Monday.",
+          "我们停工两天，周一复工。"
+        ],
+        [
+          "Good. Then let us talk about your plan for January.",
+          "好的，那我们来谈谈你一月份的计划吧。"
+        ]
+      ]
+    },
+    {
+      "title": "矿业业务｜Supplier checks before an advance",
+      "english": "Check the licence, the real capacity and the owner before any money moves.",
+      "hint": "5分钟。先核实，再付款。担保和登记的法律效力以当地律师意见和主管机关的最新规定为准。",
+      "lines": [
+        [
+          "Before we pay any advance, we check that the mining or trading licence is valid.",
+          "付任何预付款之前，我们先核实采矿或贸易许可证是否有效。"
+        ],
+        [
+          "We also need to know who really owns and controls the company.",
+          "我们还需要知道谁真正拥有和控制这家公司。"
+        ],
+        [
+          "Please show us your production records for the last six months.",
+          "请给我们看最近六个月的生产记录。"
+        ],
+        [
+          "Our team would like to see the working areas, the equipment and the stock.",
+          "我们的团队想看一下作业面、设备和库存。"
+        ],
+        [
+          "If your plan is ten tonnes a month, your past records should support that number.",
+          "如果你计划每月交10吨，过往记录应该能支撑这个数字。（教学假设）"
+        ],
+        [
+          "A pledge over equipment should be in writing and registered with the proper authority.",
+          "设备质押应当有书面协议，并在主管机关登记。"
+        ],
+        [
+          "Please confirm that this equipment is not already pledged to a bank.",
+          "请确认这些设备没有已经质押给银行。"
+        ],
+        [
+          "An advance does not change our quality, weight or traceability requirements.",
+          "付了预付款，也不改变我们对质量、重量和溯源的要求。"
+        ]
+      ]
+    },
+    {
+      "title": "押运与海关｜Collection, transport and records",
+      "english": "Control each delivery made against the advance, from the mine site to the warehouse.",
+      "hint": "5分钟。用平稳、坚定的语气读，像给供应商和司机开发车前短会。实际标签、单证和许可要求以主管部门的最新规定为准。",
+      "lines": [
+        [
+          "Each delivery against the advance needs its own lot number and delivery note.",
+          "每一批用于抵扣预付款的货，都要有单独的批次号和送货单。"
+        ],
+        [
+          "Every bag must be tagged at the mine site before it is loaded.",
+          "每一袋都必须在矿点贴好标签后才能装车。"
+        ],
+        [
+          "Please do not mix material from another site to make up the shortfall.",
+          "请不要用其他矿点的货混进来补足缺口。"
+        ],
+        [
+          "The truck must go straight to our warehouse on the agreed route.",
+          "车辆必须按约定路线直接开到我们的仓库。"
+        ],
+        [
+          "Our escort will travel with the truck and report at each checkpoint.",
+          "我们的押运人员会随车同行，并在每个检查点报告。"
+        ],
+        [
+          "If the tag numbers and the logbook do not match, we will not unload the truck.",
+          "如果标签编号和登记簿不一致，我们不会卸货。"
+        ],
+        [
+          "We calculate the deduction on the accepted dry weight, not on the truck weight.",
+          "抵扣按验收后的干重计算，不按车辆过磅重量计算。"
+        ],
+        [
+          "We do not book any export shipment until the lot is accepted and its papers are complete.",
+          "批次验收合格、文件齐全之前，我们不安排任何出口发运。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟角色扮演｜Pressure role-play",
+      "english": "Stay friendly but firm when a supplier asks for a large advance before the holidays.",
+      "hint": "15分钟。前5分钟照读，中间5分钟只看中文说英文，最后5分钟互换角色并脱稿。情景：你是基加利一家矿产品公司的采购经理，供应商要求节前拿到一大笔预付款。人物和数字均为教学假设。",
+      "lines": [
+        [
+          "Supplier: I need an advance of one hundred thousand dollars before the holidays.",
+          "供应商：节前我需要10万美元预付款。（教学假设）"
+        ],
+        [
+          "You: That is a large amount. What will you use it for?",
+          "你：这个金额不小，你打算用在哪里？"
+        ],
+        [
+          "Supplier: Wages, fuel and a new water pump. Without cash, the mine will stop.",
+          "供应商：工资、燃油和一台新水泵。没有现金，矿山就得停工。"
+        ],
+        [
+          "You: I understand. Do you have a quotation for the pump and a wage list?",
+          "你：我理解。水泵有报价单吗？工资有清单吗？"
+        ],
+        [
+          "Supplier: I can send them tonight. But another buyer will pay me today with no questions.",
+          "供应商：我今晚可以发给你。不过另一个买家今天就付钱，什么都不问。"
+        ],
+        [
+          "You: That is your choice. We offer steady business, and we pay on time when the terms are met.",
+          "你：选择权在你。我们提供的是稳定的生意，条件满足就按时付款。"
+        ],
+        [
+          "Supplier: All right. How much can you do?",
+          "供应商：好吧，你们能付多少？"
+        ],
+        [
+          "You: Sixty thousand in total, in two tranches. Thirty-five thousand first, then twenty-five thousand.",
+          "你：总共6万，分两笔。先付35,000，再付25,000。（教学假设）"
+        ],
+        [
+          "Supplier: Why not pay it all at once? Don't you trust me?",
+          "供应商：为什么不一次付清？你不信任我吗？"
+        ],
+        [
+          "You: It is not personal. We use the same rule for every supplier.",
+          "你：这不是针对你个人，我们对每家供应商都用同样的规则。"
+        ],
+        [
+          "Supplier: When do I get the second part?",
+          "供应商：第二笔什么时候给我？"
+        ],
+        [
+          "You: Within two working days after we accept the first five tonnes.",
+          "你：我们验收合格第一批5吨之后，两个工作日内付。（教学假设）"
+        ],
+        [
+          "Supplier: And how do I pay it back?",
+          "供应商：那我怎么还？"
+        ],
+        [
+          "You: We deduct three thousand dollars from every tonne, so it is cleared after twenty tonnes.",
+          "你：每吨抵扣3,000美元，交满20吨就结清。（教学假设）"
+        ],
+        [
+          "Supplier: That is too fast. Make it fifteen hundred.",
+          "供应商：扣得太快了，改成每吨1,500吧。（教学假设）"
+        ],
+        [
+          "You: I can ask my management about two thousand five hundred, if you pledge the compressor and sign a personal guarantee.",
+          "你：如果你把空压机质押给我们，并签个人担保，我可以向管理层申请每吨2,500。（教学假设）"
+        ],
+        [
+          "Supplier: I will think about the compressor. Please send the money to my brother's account. It is faster.",
+          "供应商：空压机的事我考虑一下。钱请打到我弟弟的账户，那样更快。"
+        ],
+        [
+          "You: I am sorry, we cannot do that. We only pay the company named in the contract.",
+          "你：抱歉，这不行。我们只付给合同里写明的公司。"
+        ],
+        [
+          "Supplier: And if the rain stops production and I deliver late?",
+          "供应商：如果下雨停产，我交货晚了怎么办？"
+        ],
+        [
+          "You: Tell us in writing within twenty-four hours, with a new delivery date. We will stop new advances until you catch up.",
+          "你：24小时内书面通知我们，并给出新的交货日期。补齐之前，我们暂停新的预付款。"
+        ],
+        [
+          "Supplier: Fine. If my own output is low, I can buy some bags from my neighbour.",
+          "供应商：行。如果我自己产量不够，我可以从邻居那里买几袋。"
+        ],
+        [
+          "You: No. We only accept material from your licensed site, with the correct tags. That is a condition of the contract.",
+          "你：不行。我们只收你持证矿点的货，而且标签必须正确。这是合同条件。"
+        ],
+        [
+          "Supplier: Understood. So we stay at three thousand a tonne for now. What is the next step?",
+          "供应商：明白了。那暂时就按每吨3,000。下一步做什么？"
+        ],
+        [
+          "You: Send me the licence, the bank letter and the production records today. I will send you a draft agreement tomorrow.",
+          "你：今天把许可证、银行证明信和生产记录发给我，我明天给你发协议草稿。"
+        ]
+      ]
+    },
+    {
+      "title": "五句听写｜Dictation",
+      "english": "Write down five short sentences, then check every number and small word.",
+      "hint": "4分钟。请搭档朗读或自己录音后听写，每句听两遍。写完再对照原文，重点检查 the、per、of 和复数 s。",
+      "lines": [
+        [
+          "The advance will be paid in two tranches.",
+          "预付款将分两笔支付。"
+        ],
+        [
+          "We deduct three thousand dollars per tonne.",
+          "我们每吨抵扣3,000美元。（教学假设）"
+        ],
+        [
+          "The outstanding balance is thirty-nine thousand dollars.",
+          "未结余额是39,000美元。（教学假设）"
+        ],
+        [
+          "Please send the production records before the end of the week.",
+          "请在本周结束前发来生产记录。"
+        ],
+        [
+          "No payment will be made to a personal account.",
+          "不会向任何个人账户付款。"
+        ]
+      ]
+    },
+    {
+      "title": "五题口语｜Speaking",
+      "english": "Answer five questions in two or three sentences each, without reading.",
+      "hint": "4分钟。先自己回答30秒，再看示范。示范不用背，能说出两个关键词就算过关。",
+      "lines": [
+        [
+          "Question 1: Why do you pay an advance in tranches?",
+          "问题1：为什么预付款要分批付？"
+        ],
+        [
+          "Model: It limits our risk. If the first delivery fails, we do not pay the second part.",
+          "示范：这样能控制风险。如果第一批交货失败，我们就不付第二笔。"
+        ],
+        [
+          "Question 2: How do you recover an advance?",
+          "问题2：预付款怎么收回？"
+        ],
+        [
+          "Model: We deduct a fixed amount from every accepted tonne. Both sides sign a balance statement each month.",
+          "示范：我们从每一吨验收合格的货里抵扣固定金额，双方每月签余额对账单。"
+        ],
+        [
+          "Question 3: A supplier asks you to pay a relative. What do you say?",
+          "问题3：供应商让你把钱付给他的亲戚，你怎么说？"
+        ],
+        [
+          "Model: I am sorry, but we only pay the company in the contract. The account name must match the company name.",
+          "示范：抱歉，我们只付给合同里的公司，账户名必须和公司名一致。"
+        ],
+        [
+          "Question 4: The supplier delivers three tonnes less than planned. What do you do?",
+          "问题4：供应商比计划少交3吨，你怎么做？"
+        ],
+        [
+          "Model: I ask for the reason and a new delivery date in writing. I also stop new advances until the shortfall is covered.",
+          "示范：我要求书面说明原因和新的交货日期，并在补齐缺口之前暂停新的预付款。"
+        ],
+        [
+          "Question 5: Why can the supplier not use a neighbour's material?",
+          "问题5：为什么供应商不能用邻居的货？"
+        ],
+        [
+          "Model: We cannot prove where it came from. It would break our traceability rules and could block the export.",
+          "示范：我们无法证明它的来源。这会违反溯源要求，还可能导致无法出口。"
+        ]
+      ]
+    },
+    {
+      "title": "复习｜Review",
+      "english": "Connect recent lessons with today's advance-payment negotiation.",
+      "hint": "2分钟。前三句来自最近三课，后四句是今天的要点。遮住英文，看中文说出来。",
+      "lines": [
+        [
+          "Payment will remain on hold until the discrepancy is resolved.",
+          "差异解决前，付款继续暂停。（复习 Day 49）"
+        ],
+        [
+          "We will release payment only after document verification.",
+          "只有文件核验通过后我们才放款。（复习 Day 50）"
+        ],
+        [
+          "Any extra charge needs our written approval in advance.",
+          "任何额外费用都必须事先得到我们的书面批准。（复习 Day 51）"
+        ],
+        [
+          "Know the purpose before you discuss the amount.",
+          "先弄清用途，再谈金额。（今日要点）"
+        ],
+        [
+          "Never let the outstanding balance go above the agreed limit.",
+          "未结余额绝不能超过约定限额。（今日要点）"
+        ],
+        [
+          "A slower deduction needs stronger security.",
+          "抵扣越慢，担保就要越强。（今日要点）"
+        ],
+        [
+          "An advance is not a reason to accept untraceable material.",
+          "付了预付款，不等于可以接受来源不明的货。（今日要点）"
+        ]
+      ]
+    },
+    {
+      "title": "工作陈述｜Workplace briefing",
+      "english": "Give a two-minute update to management on an advance request.",
+      "hint": "2分钟。按“请求、核实、方案、风险、控制、决定”的顺序说。计时录音，控制在两分钟内。数字为教学假设。",
+      "lines": [
+        [
+          "Good morning. This is a short update on a supplier's request for an advance.",
+          "早上好，我简要汇报一家供应商的预付款请求。"
+        ],
+        [
+          "The supplier asked for 100,000 dollars before the holidays for wages, fuel and a pump.",
+          "供应商要求节前预付10万美元，用于工资、燃油和水泵。（教学假设）"
+        ],
+        [
+          "I propose a limit of 60,000 dollars, paid in two tranches.",
+          "我建议限额6万美元，分两笔支付。（教学假设）"
+        ],
+        [
+          "The second tranche is paid only after we accept the first five tonnes.",
+          "第二笔只有在我们验收合格第一批5吨之后才付。（教学假设）"
+        ],
+        [
+          "We recover the money at 3,000 dollars per tonne over twenty tonnes.",
+          "我们按每吨3,000美元抵扣，20吨收回全部款项。（教学假设）"
+        ],
+        [
+          "The main risk is a delivery shortfall during the rainy season.",
+          "主要风险是雨季期间交货不足。"
+        ],
+        [
+          "We control it with a pledge, a monthly balance statement and a clear stop rule.",
+          "我们用质押、每月余额对账单和明确的停付规则来控制风险。"
+        ],
+        [
+          "The supplier has not agreed to the pledge yet, so I recommend that we pay nothing until it is signed.",
+          "供应商还没有同意质押，所以我建议在签署之前先不付款。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "english": "Check what you can do now, and what a safe advance needs.",
+      "hint": "1分钟。能不看稿说出来就打勾，说不出来的明天先复习那一句。",
+      "lines": [
+        [
+          "I know what the supplier will use the advance for.",
+          "我清楚供应商会把预付款用在哪里。"
+        ],
+        [
+          "The licence, the owner and the production records are checked.",
+          "许可证、实际所有人和生产记录都已核实。"
+        ],
+        [
+          "The contract states the limit, the tranches and the deduction per tonne.",
+          "合同写明了限额、分批安排和每吨抵扣金额。"
+        ],
+        [
+          "The security is in writing, and a lawyer has reviewed it.",
+          "担保有书面文件，并经律师审核。"
+        ],
+        [
+          "The account name matches the company name in the contract.",
+          "账户名与合同里的公司名一致。"
+        ],
+        [
+          "The contract says what happens if a delivery is late or short.",
+          "合同写明了迟交或少交时如何处理。"
+        ],
+        [
+          "I can calculate the outstanding balance without my notes.",
+          "我能不看笔记算出未结余额。"
+        ],
+        [
+          "I can give the two-minute briefing in English.",
+          "我能用英语完成两分钟汇报。"
+        ]
+      ]
+    }
+  ]
+}
