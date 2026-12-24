@@ -1,0 +1,631 @@
+{
+  "day": 53,
+  "date": "2026-12-24",
+  "title": "年终仓库盘点谈判：账实差异、水分变化、少袋责任与节日封库",
+  "english": "Year-end stock count: record differences, moisture change, missing bags and holiday security",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "english": "Say ten stock-count terms clearly, with the stress in the right place.",
+      "hint": "5分钟。每个词先慢读三遍，再正常读两遍。中文后面附音标和重音提示，先把重音读对，再求速度。",
+      "lines": [
+        [
+          "inventory",
+          "库存｜/ˈɪnvəntri/，重音在第一音节"
+        ],
+        [
+          "reconcile",
+          "核对、对平账目｜/ˈrekənsaɪl/，重音在第一音节"
+        ],
+        [
+          "discrepancy",
+          "差异、不符｜/dɪˈskrepənsi/，重音在第二音节"
+        ],
+        [
+          "variance",
+          "差额、偏差｜/ˈveəriəns/，重音在第一音节"
+        ],
+        [
+          "moisture",
+          "水分｜/ˈmɔɪstʃə/，重音在第一音节"
+        ],
+        [
+          "calibrate",
+          "校准｜/ˈkælɪbreɪt/，重音在第一音节"
+        ],
+        [
+          "quarantine",
+          "隔离存放｜/ˈkwɒrəntiːn/，重音在第一音节"
+        ],
+        [
+          "liability",
+          "责任、赔偿责任｜/ˌlaɪəˈbɪləti/，主重音在 bil"
+        ],
+        [
+          "pallet",
+          "托盘｜/ˈpælət/，重音在第一音节，词尾 t 要收住"
+        ],
+        [
+          "witness",
+          "见证人；见证｜/ˈwɪtnəs/，重音在第一音节"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心词｜Ten key terms",
+      "english": "Understand ten terms that decide whether a stock count can be trusted.",
+      "hint": "6分钟。先遮住中文说意思，再用每个词说一个短句。重点分清账面库存和实物库存：账上有，不等于仓库里有。",
+      "lines": [
+        [
+          "book stock",
+          "账面库存：记录上应该有的数量"
+        ],
+        [
+          "physical stock",
+          "实物库存：现场实际清点到的数量"
+        ],
+        [
+          "stock count",
+          "库存盘点"
+        ],
+        [
+          "cut-off time",
+          "截止时点：此后的进出库不计入本次盘点"
+        ],
+        [
+          "blind count",
+          "盲盘：清点人事先不知道账面数字"
+        ],
+        [
+          "recount",
+          "复盘：由另一组人重新清点"
+        ],
+        [
+          "stock variance",
+          "库存差额：账面与实物之间的差"
+        ],
+        [
+          "quarantine area",
+          "隔离区：存放状态未确认货物的区域"
+        ],
+        [
+          "sweepings",
+          "地脚料：从地面清扫收集的散落矿料"
+        ],
+        [
+          "custodian",
+          "保管人：对存放货物负有保管责任的一方"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心句｜Ten core sentences",
+      "english": "Stop the movements, count together, and put every difference in writing.",
+      "hint": "8分钟。每句读三遍：第一遍看英文，第二遍只看中文说英文，第三遍加上停顿，像站在仓库里对保管方说话一样。",
+      "lines": [
+        [
+          "Please stop all movements in and out until the count is finished.",
+          "盘点结束前，请停止一切进出库。"
+        ],
+        [
+          "We count first, and we look at the book figure afterwards.",
+          "我们先清点，之后再看账面数字。"
+        ],
+        [
+          "One person counts, and another person checks the tags.",
+          "一个人点数，另一个人核对标签。"
+        ],
+        [
+          "The physical count does not match your records.",
+          "实物清点结果与你们的记录不一致。"
+        ],
+        [
+          "Let us recount this row before we discuss the reason.",
+          "讨论原因之前，我们先把这一排重新点一遍。"
+        ],
+        [
+          "Lower weight may be due to drying, but a missing bag is not.",
+          "重量变轻可能是因为变干，但少了一袋就不是。"
+        ],
+        [
+          "Please show me the gate log and the camera records.",
+          "请给我看门岗登记和监控记录。"
+        ],
+        [
+          "Keep this lot separate until we confirm its status.",
+          "在确认状态之前，请把这一批单独存放。"
+        ],
+        [
+          "As the custodian, you are responsible for goods in your warehouse.",
+          "作为保管方，你们对仓库里的货物负责。"
+        ],
+        [
+          "Both sides should sign the count sheet before anyone leaves.",
+          "任何人离开之前，双方都应在盘点表上签字。"
+        ]
+      ]
+    },
+    {
+      "title": "数字训练｜Numbers and stock variance",
+      "english": "Separate missing bags from moisture loss, and explain the difference out loud.",
+      "hint": "5分钟。以下数字全部是教学假设，不是真实库存或市场报价。先自己算，再开口读。思路是先算少了几袋，再看剩余重量差能否用水分解释。",
+      "lines": [
+        [
+          "The book shows 960 bags at 50 kilograms each, so the book weight is 48,000 kilograms.",
+          "账面有960袋，每袋50公斤，账面重量是48,000公斤。（教学假设）"
+        ],
+        [
+          "We counted 957 bags, so three bags are missing.",
+          "我们点到957袋，所以少了3袋。（教学假设）"
+        ],
+        [
+          "Three bags at 50 kilograms make 150 kilograms.",
+          "3袋，每袋50公斤，共150公斤。（教学假设）"
+        ],
+        [
+          "The 957 bags should weigh 47,850 kilograms, but the scale shows 47,610.",
+          "957袋应重47,850公斤，但磅秤显示47,610公斤。（教学假设）"
+        ],
+        [
+          "That is another 240 kilograms, or about 0.5 percent.",
+          "这又差了240公斤，约0.5%。（教学假设）"
+        ],
+        [
+          "Moisture was 5 percent at receipt, and it is 4.5 percent now.",
+          "入库时水分是5%，现在是4.5%。（教学假设）"
+        ],
+        [
+          "The dry weight was about 45,458 kilograms, and it is about 45,468 now, so drying explains the 240 kilograms.",
+          "原来的干重约45,458公斤，现在约45,468公斤，所以这240公斤可以用变干来解释。（教学假设）"
+        ],
+        [
+          "At 20 dollars per kilogram, one 50-kilogram bag is worth about 1,000 dollars.",
+          "按每公斤20美元粗略计算，一袋50公斤约值1,000美元。（教学假设）"
+        ]
+      ]
+    },
+    {
+      "title": "影子跟读｜Shadowing",
+      "english": "Speak in smooth, connected sentences when you explain a count result.",
+      "hint": "5分钟。把七句当成一段话。第一轮逐句跟读，第二轮晚半秒跟读，第三轮脱稿说大意。重读 bags、weight、separate。",
+      "lines": [
+        [
+          "Thank you all for staying late to finish the count.",
+          "谢谢大家留到这么晚完成盘点。"
+        ],
+        [
+          "We found two different problems, and we should keep them separate.",
+          "我们发现了两个不同的问题，应该分开处理。"
+        ],
+        [
+          "The first one is weight, and the moisture test explains it.",
+          "第一个是重量，水分检测可以解释。"
+        ],
+        [
+          "The second one is missing bags, and moisture cannot explain that.",
+          "第二个是少袋，这不能用水分来解释。"
+        ],
+        [
+          "So we will check the gate log, the sample room and the loading area.",
+          "所以我们要查门岗登记、样品间和装车区。"
+        ],
+        [
+          "Until we have an answer, we will not change the records.",
+          "在有答案之前，我们不会改动记录。"
+        ],
+        [
+          "We only write down what we have seen and counted.",
+          "我们只写下亲眼看到、亲手点到的结果。"
+        ]
+      ]
+    },
+    {
+      "title": "商务寒暄｜Small talk",
+      "english": "Greet a warehouse partner before the holiday, then start the work.",
+      "hint": "3分钟。一人分饰两角。寒暄控制在一分钟内，最后一句自然转入正题。",
+      "lines": [
+        [
+          "Good morning. The city is already quiet today.",
+          "早上好。今天城里已经很安静了。"
+        ],
+        [
+          "Yes, many people have left to spend the holiday with their families.",
+          "是啊，很多人已经回家和家人过节了。"
+        ],
+        [
+          "Are you travelling, or staying in Kigali?",
+          "你要出门，还是留在基加利？"
+        ],
+        [
+          "I am staying. My children want a big lunch tomorrow.",
+          "我留下来。孩子们明天想吃一顿丰盛的午餐。"
+        ],
+        [
+          "That sounds lovely. I hope we can get you home on time today.",
+          "听起来真好。希望今天能让你准时回家。"
+        ],
+        [
+          "Me too. Shall we start with the first row?",
+          "我也希望。我们从第一排开始好吗？"
+        ]
+      ]
+    },
+    {
+      "title": "矿业业务｜Stock count and lot control",
+      "english": "Run a clean count, and keep every lot identifiable.",
+      "hint": "5分钟。先冻结、再清点、后对账。实际溯源和仓储要求以主管部门的最新规定和合同约定为准。",
+      "lines": [
+        [
+          "Before we start, we agree on the cut-off time and stop all movements.",
+          "开始之前，我们先约定截止时点，并停止一切进出库。"
+        ],
+        [
+          "We check that the scale has been calibrated and that the certificate is still valid.",
+          "我们检查磅秤是否已校准，以及校准证书是否仍在有效期内。"
+        ],
+        [
+          "Each lot must have its own space, its own sign and its own tag list.",
+          "每一批都必须有单独的位置、标识和标签清单。"
+        ],
+        [
+          "A bag with a damaged tag goes to the quarantine area, not back to the pile.",
+          "标签损坏的袋子要放进隔离区，不能放回货堆。"
+        ],
+        [
+          "Sweepings must be weighed and recorded, and never used to fill a missing bag.",
+          "地脚料必须称重并记录，绝不能用来填补缺少的袋子。"
+        ],
+        [
+          "We take a new moisture sample when the weight has changed.",
+          "重量发生变化时，我们重新取水分样。"
+        ],
+        [
+          "Compare dry weight with dry weight, not wet weight with dry weight.",
+          "要用干重和干重比较，不要用湿重和干重比较。"
+        ],
+        [
+          "We correct the records only with a signed report and a clear reason.",
+          "只有在有签字报告和明确原因时，我们才更正记录。"
+        ]
+      ]
+    },
+    {
+      "title": "押运与海关｜Holiday security and customs",
+      "english": "Lock the warehouse, control the keys, and protect the seals over the holiday.",
+      "hint": "5分钟。用平稳、坚定的语气读，像给保安和押运人员开交班短会。受海关监管货物的处理以海关的最新要求为准。",
+      "lines": [
+        [
+          "No truck will be loaded until the count sheet is signed.",
+          "盘点表签字之前，不装任何车。"
+        ],
+        [
+          "If a seal is broken, do not touch it. Take a photo and call me first.",
+          "如果封签破损，不要碰它，先拍照并打电话给我。"
+        ],
+        [
+          "We need two people and two different keys to open the store.",
+          "打开库房需要两个人和两把不同的钥匙。"
+        ],
+        [
+          "Please write down the new seal numbers before you lock the door.",
+          "锁门之前，请记下新的封签编号。"
+        ],
+        [
+          "The guards should record every visitor, every vehicle and every time.",
+          "保安应记录每位访客、每辆车和每次进出的时间。"
+        ],
+        [
+          "Goods under customs control cannot be opened or moved without permission.",
+          "受海关监管的货物，未经许可不得开启或移动。"
+        ],
+        [
+          "If the count changes the export quantity, we must correct the documents before departure.",
+          "如果盘点改变了出口数量，我们必须在发车前更正单证。"
+        ],
+        [
+          "The escort team will check the bag count again when the truck is loaded.",
+          "装车时，押运人员会再次核对袋数。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟角色扮演｜Pressure role-play",
+      "english": "Stay polite but firm when a warehouse operator wants to sign quickly and go home.",
+      "hint": "15分钟。前5分钟照读，中间5分钟只看中文说英文，最后5分钟互换角色并脱稿。情景：你是基加利一家矿产品公司的经理，货物存放在第三方仓库，节前盘点发现少了3袋。人物和数字均为教学假设。",
+      "lines": [
+        [
+          "Operator: The count is almost right. Let us sign now and go home.",
+          "仓库方：盘点基本没问题，我们现在签字回家吧。"
+        ],
+        [
+          "You: I would like to go home too, but we are three bags short.",
+          "你：我也想回家，但是我们少了3袋。（教学假设）"
+        ],
+        [
+          "Operator: Three bags out of 960 is nothing.",
+          "仓库方：960袋里少3袋，不算什么。（教学假设）"
+        ],
+        [
+          "You: For us, every bag has a tag and a history. We need to find them.",
+          "你：对我们来说，每一袋都有标签和来源记录，必须找到。"
+        ],
+        [
+          "Operator: Maybe the material just dried. The weight is lower too.",
+          "仓库方：可能只是货变干了，重量也轻了。"
+        ],
+        [
+          "You: Drying changes the weight, not the number of bags.",
+          "你：变干改变的是重量，不是袋数。"
+        ],
+        [
+          "Operator: Fine. What do you want to do?",
+          "仓库方：好吧，那你想怎么做？"
+        ],
+        [
+          "You: First, recount row six. Then check the sample room and the gate log.",
+          "你：先复盘第六排，再查样品间和门岗登记。"
+        ],
+        [
+          "Operator: We found two bags in the sample room. My staff forgot to record them.",
+          "仓库方：在样品间找到了两袋，我的员工忘了登记。（教学假设）"
+        ],
+        [
+          "You: Good. Please read me the tag numbers, and we will match them with the list.",
+          "你：很好。请把标签号读给我听，我们和清单核对。"
+        ],
+        [
+          "Operator: They match. So only one bag is missing. We can fill a new bag with sweepings.",
+          "仓库方：对得上，所以只少一袋。我们可以用地脚料装一袋补上。（教学假设）"
+        ],
+        [
+          "You: No, we cannot do that. Nobody can prove where that material came from.",
+          "你：不行，没人能证明那些料的来源。"
+        ],
+        [
+          "Operator: Then just write 960 on the sheet, and we will look for it next week.",
+          "仓库方：那表上先写960，我们下周再找。（教学假设）"
+        ],
+        [
+          "You: I can only sign the real number. We write 959 found and one missing.",
+          "你：我只能签真实数字。我们写：找到959袋，缺1袋。（教学假设）"
+        ],
+        [
+          "Operator: My boss will be angry. Can we keep this between us?",
+          "仓库方：我老板会生气的，这事能不能只有我们俩知道？"
+        ],
+        [
+          "You: I understand it is uncomfortable, but I have to report it today.",
+          "你：我理解这让你为难，但我今天必须上报。"
+        ],
+        [
+          "Operator: We can give you a credit of five hundred dollars and close the matter.",
+          "仓库方：我们可以给你抵减500美元，这事就算了结。（教学假设）"
+        ],
+        [
+          "You: The bag is worth about one thousand dollars, and we do not know the cause yet.",
+          "你：这一袋约值1,000美元，而且原因还没查清。（教学假设）"
+        ],
+        [
+          "Operator: So what do you propose?",
+          "仓库方：那你有什么建议？"
+        ],
+        [
+          "You: Send me a written report by noon on Monday. If the bag is not found, you credit the full value.",
+          "你：周一中午前给我书面报告。如果找不到，你们按全额抵减。（教学假设）"
+        ],
+        [
+          "Operator: Full value is possible, but only if you keep your stock here next year.",
+          "仓库方：全额可以，但你们明年要继续把货存在这里。"
+        ],
+        [
+          "You: Those are two separate matters. Better control will help us make that decision.",
+          "你：这是两件事。你们管控得更好，才有助于我们做那个决定。"
+        ],
+        [
+          "Operator: All right. And over the holiday?",
+          "仓库方：好吧，那节日期间呢？"
+        ],
+        [
+          "You: New seals today, two keys, a guard day and night, and no movements before Monday.",
+          "你：今天换新封签，双人双钥匙，昼夜有人值守，周一前不进不出。"
+        ],
+        [
+          "Operator: Agreed. I will write it on the count sheet, and we both sign.",
+          "仓库方：同意。我写在盘点表上，我们双方签字。"
+        ],
+        [
+          "You: Thank you. I appreciate your help, and I wish you a peaceful holiday.",
+          "你：谢谢你的配合，祝你节日平安。"
+        ]
+      ]
+    },
+    {
+      "title": "五句听写｜Dictation",
+      "english": "Write down five short sentences, then check every number and small word.",
+      "hint": "4分钟。请搭档朗读或自己录音后听写，每句听两遍。写完再对照原文，重点检查 the、in、by 和复数 s。",
+      "lines": [
+        [
+          "We counted nine hundred and fifty-seven bags in the first count.",
+          "第一次清点，我们点到957袋。（教学假设）"
+        ],
+        [
+          "Two bags were found in the sample room.",
+          "在样品间找到了两袋。（教学假设）"
+        ],
+        [
+          "The moisture is now four point five percent.",
+          "现在水分是4.5%。（教学假设）"
+        ],
+        [
+          "Please send the written report by noon on Monday.",
+          "请在周一中午前发来书面报告。"
+        ],
+        [
+          "Nothing leaves the warehouse before both sides sign.",
+          "双方签字之前，任何货物都不能离开仓库。"
+        ]
+      ]
+    },
+    {
+      "title": "五题口语｜Speaking",
+      "english": "Answer five questions in two or three sentences each, without reading.",
+      "hint": "4分钟。先自己回答30秒，再看示范。示范不用背，能说出两个关键词就算过关。",
+      "lines": [
+        [
+          "Question 1: Why do you stop all movements before a stock count?",
+          "问题1：盘点前为什么要停止一切进出库？"
+        ],
+        [
+          "Model: If bags move during the count, we may count them twice or miss them. The result would not be reliable.",
+          "示范：如果清点时还有货在动，可能重复点或漏点，结果就不可靠。"
+        ],
+        [
+          "Question 2: The weight is lower, but the bag count is correct. What do you check?",
+          "问题2：重量变轻了，但袋数正确，你查什么？"
+        ],
+        [
+          "Model: I check the scale and take a new moisture sample. Then I compare the dry weights.",
+          "示范：我检查磅秤，重新取水分样，然后比较干重。"
+        ],
+        [
+          "Question 3: Why can you not replace a missing bag with sweepings?",
+          "问题3：为什么不能用地脚料补上缺少的一袋？"
+        ],
+        [
+          "Model: Sweepings may come from several lots. We cannot prove the origin, so the tag would be false.",
+          "示范：地脚料可能来自好几个批次，来源无法证明，标签就成了假的。"
+        ],
+        [
+          "Question 4: The operator asks you to sign the wrong number. What do you say?",
+          "问题4：仓库方要你签一个错误的数字，你怎么说？"
+        ],
+        [
+          "Model: I am sorry, I can only sign what we counted. We can add a note about the missing bag.",
+          "示范：抱歉，我只能签我们实际点到的数字。可以加一条缺袋的备注。"
+        ],
+        [
+          "Question 5: How do you protect the stock over a holiday?",
+          "问题5：节日期间怎样保护库存？"
+        ],
+        [
+          "Model: We use new seals, two keys and a guard log. No goods move until we reopen the store together.",
+          "示范：使用新封签、双钥匙和值守登记。双方一起重新开库之前，货物一律不动。"
+        ]
+      ]
+    },
+    {
+      "title": "复习｜Review",
+      "english": "Connect recent lessons with today's stock count.",
+      "hint": "2分钟。前三句来自最近三课，后四句是今天的要点。遮住英文，看中文说出来。",
+      "lines": [
+        [
+          "We will release payment only after document verification.",
+          "只有文件核验通过后我们才放款。（复习 Day 50）"
+        ],
+        [
+          "Any extra charge needs our written approval in advance.",
+          "任何额外费用都必须事先得到我们的书面批准。（复习 Day 51）"
+        ],
+        [
+          "Both sides must sign the balance statement every month.",
+          "双方每个月都必须在余额对账单上签字。（复习 Day 52）"
+        ],
+        [
+          "Count the bags first, then explain the weight.",
+          "先点袋数，再解释重量。（今日要点）"
+        ],
+        [
+          "Moisture can explain a weight loss, but never a missing bag.",
+          "水分可以解释重量减少，但绝不能解释少袋。（今日要点）"
+        ],
+        [
+          "Do not correct the records until you know the reason.",
+          "没弄清原因之前，不要更正记录。（今日要点）"
+        ],
+        [
+          "Sign only the number that you have really counted.",
+          "只签你真正点到的数字。（今日要点）"
+        ]
+      ]
+    },
+    {
+      "title": "工作陈述｜Workplace briefing",
+      "english": "Give a two-minute update to management on the year-end count.",
+      "hint": "2分钟。按“结果、原因、缺口、控制、决定”的顺序说。计时录音，控制在两分钟内。数字为教学假设。",
+      "lines": [
+        [
+          "Good afternoon. This is a short update on the year-end stock count.",
+          "下午好，我简要汇报年终库存盘点情况。"
+        ],
+        [
+          "The book shows 960 bags, and we have found 959.",
+          "账面960袋，我们找到了959袋。（教学假设）"
+        ],
+        [
+          "In the first count, three bags were missing, but two were in the sample room.",
+          "第一次清点少了3袋，其中两袋在样品间。（教学假设）"
+        ],
+        [
+          "The 957 bags on the scale were 240 kilograms lighter than expected, and the moisture test explains this.",
+          "过磅的957袋比预期轻240公斤，水分检测可以解释。（教学假设）"
+        ],
+        [
+          "One bag, worth about 1,000 dollars, is still missing.",
+          "还有一袋没有找到，约值1,000美元。（教学假设）"
+        ],
+        [
+          "The warehouse operator will send a written report by noon on Monday.",
+          "仓库方将在周一中午前提交书面报告。"
+        ],
+        [
+          "Until then, the store is sealed, and no goods will move.",
+          "在此之前，库房保持封闭，货物一律不动。"
+        ],
+        [
+          "I recommend that we claim the full value if the bag is not found, and review the storage contract in January.",
+          "我建议，如果找不到这一袋，就按全额索赔，并在一月份重新审查仓储合同。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "english": "Check what you can do now, and what a reliable stock count needs.",
+      "hint": "1分钟。能不看稿说出来就打勾，说不出来的明天先复习那一句。",
+      "lines": [
+        [
+          "All movements stopped before the count started.",
+          "盘点开始前，所有进出库都已停止。"
+        ],
+        [
+          "Two people counted, and a second team did the recount.",
+          "由两人清点，并由另一组人复盘。"
+        ],
+        [
+          "Every tag number was matched with the list.",
+          "每个标签号都已和清单核对。"
+        ],
+        [
+          "Weight differences were checked on a dry basis.",
+          "重量差异已按干重核对。"
+        ],
+        [
+          "Lots with unclear status are in the quarantine area.",
+          "状态不明的批次已放入隔离区。"
+        ],
+        [
+          "The count sheet shows the real number and both signatures.",
+          "盘点表写明真实数字，并有双方签字。"
+        ],
+        [
+          "I can explain the difference between moisture loss and a missing bag.",
+          "我能说清水分损失和少袋的区别。"
+        ],
+        [
+          "I can give the two-minute briefing in English.",
+          "我能用英语完成两分钟汇报。"
+        ]
+      ]
+    }
+  ]
+}
