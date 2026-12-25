@@ -1,0 +1,631 @@
+{
+  "day": 54,
+  "date": "2026-12-25",
+  "title": "年度供货合同续签谈判：保证数量、杂质扣罚、不可抗力与独家条款",
+  "english": "Annual supply contract renewal: committed quantity, impurity penalties, force majeure and exclusivity",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "english": "Say ten contract terms clearly, with the stress in the right place.",
+      "hint": "5分钟。每个词先慢读三遍，再正常读两遍。中文后面附音标和重音提示，先把重音读对，再求速度。",
+      "lines": [
+        [
+          "renewal",
+          "续签、续期｜/rɪˈnjuːəl/，重音在第二音节"
+        ],
+        [
+          "clause",
+          "条款｜/klɔːz/，词尾读 z，不读 s"
+        ],
+        [
+          "tolerance",
+          "允许偏差、容差｜/ˈtɒlərəns/，重音在第一音节"
+        ],
+        [
+          "arsenic",
+          "砷｜/ˈɑːsnɪk/，重音在第一音节"
+        ],
+        [
+          "penalty",
+          "扣罚、罚款｜/ˈpenəlti/，重音在第一音节"
+        ],
+        [
+          "termination",
+          "终止（合同）｜/ˌtɜːmɪˈneɪʃn/，主重音在 na"
+        ],
+        [
+          "force majeure",
+          "不可抗力｜/ˌfɔːs mæˈʒɜː/，来自法语，主重音在最后"
+        ],
+        [
+          "arbitration",
+          "仲裁｜/ˌɑːbɪˈtreɪʃn/，主重音在 tra"
+        ],
+        [
+          "exclusivity",
+          "独家、排他｜/ˌekskluːˈsɪvəti/，主重音在 siv"
+        ],
+        [
+          "breach",
+          "违约、违反｜/briːtʃ/，长音 ee，词尾 ch 要读清"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心词｜Ten key terms",
+      "english": "Understand ten terms that decide the risk in an annual supply contract.",
+      "hint": "6分钟。先遮住中文说意思，再用每个词说一个短句。重点分清“目标数量”和“保证数量”：没做到保证数量，可能要赔偿。",
+      "lines": [
+        [
+          "annual supply contract",
+          "年度供货合同"
+        ],
+        [
+          "committed quantity",
+          "保证数量：卖方承诺必须交付的数量"
+        ],
+        [
+          "quantity tolerance",
+          "数量容差：允许多交或少交的范围"
+        ],
+        [
+          "shortfall",
+          "短缺量：实际交货低于最低数量的部分"
+        ],
+        [
+          "payable metal",
+          "计价金属量：扣减之后买方付款的金属含量"
+        ],
+        [
+          "treatment charge",
+          "加工费：冶炼厂处理精矿收取的费用"
+        ],
+        [
+          "impurity penalty",
+          "杂质扣罚：杂质超过约定限度时的扣款"
+        ],
+        [
+          "notice period",
+          "通知期：终止或变更之前必须提前通知的时间"
+        ],
+        [
+          "cure period",
+          "补救期：违约方改正问题的期限"
+        ],
+        [
+          "governing law",
+          "适用法律：合同按哪个国家的法律解释"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心句｜Ten core sentences",
+      "english": "Promise only what you can deliver, and link every obligation to a clear condition.",
+      "hint": "8分钟。每句读三遍：第一遍看英文，第二遍只看中文说英文，第三遍加上停顿，像坐在买方对面一样说。",
+      "lines": [
+        [
+          "We would like to renew the contract, but some terms need to change.",
+          "我们愿意续签合同，但有些条款需要调整。"
+        ],
+        [
+          "We can commit to a quantity that we have already proved we can deliver.",
+          "我们可以承诺一个已经证明自己能交付的数量。"
+        ],
+        [
+          "Anything above that should be a target, not an obligation.",
+          "超出的部分应该是目标，而不是义务。"
+        ],
+        [
+          "We need a ten percent tolerance, at the seller's option.",
+          "我们需要10%的容差，由卖方选择。（教学假设）"
+        ],
+        [
+          "Please show us how you calculate the impurity penalty.",
+          "请向我们说明杂质扣罚是怎样计算的。"
+        ],
+        [
+          "A penalty should start only above the agreed limit.",
+          "只有超过约定限度时，才应该开始扣罚。"
+        ],
+        [
+          "Force majeure must protect both sides, not only the buyer.",
+          "不可抗力条款必须保护双方，而不只是买方。"
+        ],
+        [
+          "If one side breaks the contract, it should have time to fix the problem.",
+          "如果一方违约，应当给它时间改正。"
+        ],
+        [
+          "We cannot accept exclusivity without a guaranteed volume from you.",
+          "如果你们不保证采购量，我们不能接受独家条款。"
+        ],
+        [
+          "Our lawyer must read the final text before we sign.",
+          "签字之前，我们的律师必须审阅最终文本。"
+        ]
+      ]
+    },
+    {
+      "title": "数字训练｜Numbers and contract value",
+      "english": "Calculate the payable price, the penalty and the shortfall out loud.",
+      "hint": "5分钟。以下数字全部是教学假设，不是市场报价，也不是真实合同条件。先自己算，再开口读。思路是：先算计价品位，再减加工费，最后减杂质扣罚。",
+      "lines": [
+        [
+          "The contract is for 240 dry tonnes a year, or 20 tonnes a month.",
+          "合同数量为每年240干吨，也就是每月20吨。（教学假设）"
+        ],
+        [
+          "With a ten percent tolerance, we may deliver between 18 and 22 tonnes a month.",
+          "有10%的容差，我们每月可以交18到22吨。（教学假设）"
+        ],
+        [
+          "The tin price is 30,000 US dollars per tonne, and the grade is 65 percent.",
+          "锡价为每吨30,000美元，品位为65%。（教学假设）"
+        ],
+        [
+          "After a one-unit deduction, 64 percent is payable, so the metal value is 19,200 dollars.",
+          "扣减1个单位后，按64%计价，所以金属价值是19,200美元。（教学假设）"
+        ],
+        [
+          "We subtract a treatment charge of 900 dollars, and that leaves 18,300.",
+          "减去900美元加工费，剩18,300美元。（教学假设）"
+        ],
+        [
+          "Arsenic is 0.8 percent, and the limit is 0.5. At ten dollars for each 0.1 percent, the penalty is 30 dollars per tonne.",
+          "砷含量0.8%，限度是0.5%。每超0.1%扣10美元，所以每吨扣30美元。（教学假设）"
+        ],
+        [
+          "The final price is 18,270 dollars per dry tonne, so 20 tonnes are worth 365,400 dollars.",
+          "最终价格是每干吨18,270美元，20吨价值365,400美元。（教学假设）"
+        ],
+        [
+          "If we deliver only 15 tonnes, we are three tonnes below the minimum. At 300 dollars per tonne, we owe 900 dollars.",
+          "如果只交15吨，就比最低数量少3吨。按每吨300美元计算，我们要赔900美元。（教学假设）"
+        ]
+      ]
+    },
+    {
+      "title": "影子跟读｜Shadowing",
+      "english": "Speak in smooth, connected sentences when you explain your position on a renewal.",
+      "hint": "5分钟。把七句当成一段话。第一轮逐句跟读，第二轮晚半秒跟读，第三轮脱稿说大意。重读 renew、promise、both。",
+      "lines": [
+        [
+          "We value this relationship, and we want to renew the contract.",
+          "我们重视这段合作关系，也希望续签合同。"
+        ],
+        [
+          "But a good contract must work in a bad month, not only in a good one.",
+          "但一份好合同，在情况不好的月份也要行得通，而不只是在顺利的时候。"
+        ],
+        [
+          "In the rainy season, roads close and production goes down.",
+          "雨季道路会中断，产量也会下降。"
+        ],
+        [
+          "So we will promise a quantity that we can really deliver.",
+          "所以我们只承诺真正能交付的数量。"
+        ],
+        [
+          "If we have more material, we will offer it to you first.",
+          "如果有更多的货，我们会先提供给你们。"
+        ],
+        [
+          "In return, we need fair penalties and faster payment.",
+          "作为交换，我们需要合理的扣罚和更快的付款。"
+        ],
+        [
+          "That way, the contract protects both of us.",
+          "这样，合同就能保护我们双方。"
+        ]
+      ]
+    },
+    {
+      "title": "商务寒暄｜Small talk",
+      "english": "Exchange holiday greetings on a call, then move politely to the contract.",
+      "hint": "3分钟。一人分饰两角。寒暄控制在一分钟内，最后一句自然转入正题。对方不一定过圣诞节，用 Happy holidays 比较稳妥。",
+      "lines": [
+        [
+          "Happy holidays! Thank you for taking my call today.",
+          "节日快乐！谢谢你今天接我的电话。"
+        ],
+        [
+          "Happy holidays to you too. Is your office closed this week?",
+          "也祝你节日快乐。你们办公室这周放假吗？"
+        ],
+        [
+          "Most people are at home, but a small team is still working.",
+          "大部分人在家，不过还有一个小团队在上班。"
+        ],
+        [
+          "It is the same here. I hope you get some time with your family.",
+          "我们这边也一样。希望你能抽时间陪陪家人。"
+        ],
+        [
+          "I will, this evening. We always have dinner together.",
+          "会的，就在今晚，我们总是一起吃晚饭。"
+        ],
+        [
+          "Lovely. Then let us use this hour well. Shall we start with the quantity?",
+          "真好。那我们好好利用这一小时。先从数量谈起，好吗？"
+        ]
+      ]
+    },
+    {
+      "title": "矿业业务｜Quality, sampling and payment terms",
+      "english": "Agree how the goods are tested, who decides a dispute, and when the money is paid.",
+      "hint": "5分钟。把质量、检验和付款三条连起来谈。检验方法、分割限和付款比例以实际合同为准。",
+      "lines": [
+        [
+          "The contract should name the sampling method and the laboratory.",
+          "合同应当写明取样方法和化验室。"
+        ],
+        [
+          "Both sides may send a representative to witness the sampling.",
+          "双方都可以派代表见证取样。"
+        ],
+        [
+          "We divide the sample into sealed sets for the buyer, the seller and the umpire.",
+          "我们把样品分成几份并封好，分别给买方、卖方和仲裁化验室。"
+        ],
+        [
+          "If the two results are close, we use the average.",
+          "如果两个结果接近，我们取平均值。"
+        ],
+        [
+          "If the gap is larger than the splitting limit, the umpire laboratory decides.",
+          "如果差距超过分割限，由仲裁化验室决定。"
+        ],
+        [
+          "The buyer pays 85 percent against the shipping documents.",
+          "买方凭装运单证支付85%。（教学假设）"
+        ],
+        [
+          "The balance is due within ten days after the final assay.",
+          "余款在最终化验结果出具后10天内付清。（教学假设）"
+        ],
+        [
+          "The buyer may reject a lot only for reasons written in the contract.",
+          "买方只能以合同写明的理由拒收一批货。"
+        ]
+      ]
+    },
+    {
+      "title": "押运与海关｜Delivery, traceability and customs",
+      "english": "Put transport, documents and border delays into the contract before they become a dispute.",
+      "hint": "5分钟。用平稳、坚定的语气读，像在给物流和单证同事讲合同要求。许可、标签和申报要求以主管部门和海关的最新规定为准。",
+      "lines": [
+        [
+          "The contract must say exactly where the risk passes to the buyer.",
+          "合同必须写清楚风险在哪个地点转移给买方。"
+        ],
+        [
+          "Every lot must have complete traceability records before it leaves the warehouse.",
+          "每一批货离开仓库之前，都必须有完整的溯源记录。"
+        ],
+        [
+          "We will not ship a lot with missing tags, even if we are short this month.",
+          "即使本月数量不够，标签缺失的批次我们也不会发运。"
+        ],
+        [
+          "The export permit and the customs declaration must show the same lot number and weight.",
+          "出口许可和海关申报上的批次号和重量必须一致。"
+        ],
+        [
+          "If the border is closed, we will inform the buyer in writing within 48 hours.",
+          "如果边境关闭，我们会在48小时内书面通知买方。（教学假设）"
+        ],
+        [
+          "We need proof of the closure, such as an official notice.",
+          "我们需要关闭的证明，例如官方通知。"
+        ],
+        [
+          "The escort team must check the seals at every stop and record the time.",
+          "押运人员必须在每个停靠点检查封签并记录时间。"
+        ],
+        [
+          "A delay at customs caused by our own mistake is not force majeure.",
+          "因我们自己的错误造成的海关延误，不属于不可抗力。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟角色扮演｜Pressure role-play",
+      "english": "Protect your company when a large buyer wants a bigger promise and a signature today.",
+      "hint": "15分钟。前5分钟照读，中间5分钟只看中文说英文，最后5分钟互换角色并脱稿。情景：你是基加利一家锡精矿出口公司的商务经理，海外冶炼厂的采购经理要求你今天就续签年度合同。人物和数字均为教学假设。",
+      "lines": [
+        [
+          "Buyer: We want 300 tonnes next year, and we want you to sign today.",
+          "买方：明年我们要300吨，而且希望你今天就签。（教学假设）"
+        ],
+        [
+          "You: Thank you for your confidence. This year we delivered 236 tonnes, so I cannot promise 300.",
+          "你：谢谢你们的信任。今年我们交了236吨，所以我不能承诺300吨。（教学假设）"
+        ],
+        [
+          "Buyer: Other suppliers say yes to that number.",
+          "买方：别的供应商都答应这个数量。"
+        ],
+        [
+          "You: They may say yes today. I would like to say something that is still true in April.",
+          "你：他们今天可能会答应。我想说的是到四月份仍然算数的话。"
+        ],
+        [
+          "Buyer: So what can you commit to?",
+          "买方：那你能承诺多少？"
+        ],
+        [
+          "You: 240 tonnes, with a ten percent tolerance at our option. Above that, you get the first offer.",
+          "你：240吨，10%的容差由我方选择。超出部分优先提供给你们。（教学假设）"
+        ],
+        [
+          "Buyer: If you fail to deliver, we want 1,000 dollars for every missing tonne.",
+          "买方：如果你们交不出货，每缺一吨我们要1,000美元。（教学假设）"
+        ],
+        [
+          "You: That is too high. We can accept 300 dollars per tonne, with a yearly cap.",
+          "你：太高了。我们可以接受每吨300美元，并设年度上限。（教学假设）"
+        ],
+        [
+          "Buyer: Why should there be a cap?",
+          "买方：为什么要有上限？"
+        ],
+        [
+          "You: Because one bad season should not close a good supplier.",
+          "你：因为一个不好的季节，不应该拖垮一家好供应商。"
+        ],
+        [
+          "Buyer: I will check the cap with my director. Now, arsenic. We want a penalty from zero.",
+          "买方：上限我要请示总监。现在谈砷，我们要求从零开始扣罚。"
+        ],
+        [
+          "You: Every concentrate has some arsenic. The current limit is 0.5 percent. Please keep it.",
+          "你：所有精矿都会含一点砷。现在的限度是0.5%，请保持不变。（教学假设）"
+        ],
+        [
+          "Buyer: Your last lot was at 0.8.",
+          "买方：你们上一批是0.8%。（教学假设）"
+        ],
+        [
+          "You: Yes, and we paid the penalty for it. That shows the current rule works.",
+          "你：对，那一批我们已经付了扣罚，这说明现行规则有效。"
+        ],
+        [
+          "Buyer: Fine. But we also want exclusivity. You sell only to us.",
+          "买方：好。但我们还要独家，你们只能卖给我们。"
+        ],
+        [
+          "You: Will you guarantee to buy everything we produce, even when the market is weak?",
+          "你：即使市场疲软，你们也保证买下我们的全部产量吗？"
+        ],
+        [
+          "Buyer: No, I cannot guarantee that.",
+          "买方：不，这个我不能保证。"
+        ],
+        [
+          "You: Then I cannot give you exclusivity. The first offer is a fair middle way.",
+          "你：那我也不能给你们独家。优先提供是一个公平的折中办法。"
+        ],
+        [
+          "Buyer: One more thing. If you are short one month, just add material from another site and use the same tags.",
+          "买方：还有一件事。如果哪个月不够，就从别的矿点加些料，用同样的标签。"
+        ],
+        [
+          "You: No. We never do that. A false origin would break the law and this contract.",
+          "你：不行，我们绝不这样做。虚假来源既违法，也违反这份合同。"
+        ],
+        [
+          "Buyer: All right, forget it. What do you need from us?",
+          "买方：好吧，当我没说。那你们需要我们做什么？"
+        ],
+        [
+          "You: Payment of 85 percent within five working days after we send the documents.",
+          "你：我们提交单证后，五个工作日内支付85%。（教学假设）"
+        ],
+        [
+          "Buyer: I can do seven days, if you send clean documents.",
+          "买方：如果单证没有问题，我可以做到七天。（教学假设）"
+        ],
+        [
+          "You: Seven working days is acceptable, but late payment must carry interest.",
+          "你：七个工作日可以接受，但逾期付款必须计息。（教学假设）"
+        ],
+        [
+          "Buyer: Agreed in principle. So, will you sign now?",
+          "买方：原则上同意。那你现在签字吗？"
+        ],
+        [
+          "You: Not today. I will send you a written summary tonight, and our lawyer will review the full text by Wednesday.",
+          "你：今天不签。我今晚发书面纪要给你，我们的律师会在周三前审完全文。"
+        ]
+      ]
+    },
+    {
+      "title": "五句听写｜Dictation",
+      "english": "Write down five short sentences, then check every number and small word.",
+      "hint": "4分钟。请搭档朗读或自己录音后听写，每句听两遍。写完再对照原文，重点检查 the、of、by、within 和复数 s。",
+      "lines": [
+        [
+          "The minimum quantity is eighteen tonnes per month.",
+          "最低数量是每月18吨。（教学假设）"
+        ],
+        [
+          "The arsenic limit is zero point five percent.",
+          "砷的限度是0.5%。（教学假设）"
+        ],
+        [
+          "Please send the notice in writing within forty-eight hours.",
+          "请在48小时内发出书面通知。（教学假设）"
+        ],
+        [
+          "The balance is due within ten days of the final assay.",
+          "余款应在最终化验结果出具后10天内付清。（教学假设）"
+        ],
+        [
+          "We will sign after our lawyer has reviewed the contract.",
+          "我们的律师审阅合同之后，我们再签字。"
+        ]
+      ]
+    },
+    {
+      "title": "五题口语｜Speaking",
+      "english": "Answer five questions in two or three sentences each, without reading.",
+      "hint": "4分钟。先自己回答30秒，再看示范。示范不用背，能说出两个关键词就算过关。",
+      "lines": [
+        [
+          "Question 1: What is the difference between a target and a committed quantity?",
+          "问题1：目标数量和保证数量有什么区别？"
+        ],
+        [
+          "Model: A target is a plan. A committed quantity is a promise, and we may have to pay if we miss it.",
+          "示范：目标是计划。保证数量是承诺，没做到可能要赔偿。"
+        ],
+        [
+          "Question 2: Why do you need a quantity tolerance?",
+          "问题2：为什么需要数量容差？"
+        ],
+        [
+          "Model: Production changes from month to month, especially in the rainy season. A tolerance gives us room without breaking the contract.",
+          "示范：产量每个月都有变化，雨季尤其如此。容差让我们有余地，又不会违约。"
+        ],
+        [
+          "Question 3: The buyer asks for exclusivity. What do you say?",
+          "问题3：买方要求独家，你怎么说？"
+        ],
+        [
+          "Model: We can discuss it if you guarantee the volume. Without that, we can only give you the first offer.",
+          "示范：如果你们保证采购量，可以讨论。否则我们只能给你们优先权。"
+        ],
+        [
+          "Question 4: Is every delay a case of force majeure?",
+          "问题4：所有延误都算不可抗力吗？"
+        ],
+        [
+          "Model: No. It must be outside our control, and we must give notice and proof. A mistake in our own documents does not count.",
+          "示范：不是。它必须超出我们的控制，而且我们要发出通知并提供证明。我们自己单证出错不算。"
+        ],
+        [
+          "Question 5: The buyer wants you to sign today. How do you answer?",
+          "问题5：买方要你今天就签，你怎么回答？"
+        ],
+        [
+          "Model: We agree on the main points, and I will confirm them in writing tonight. We will sign after the legal review.",
+          "示范：主要条款我们已达成一致，今晚我会书面确认。法律审阅之后我们再签字。"
+        ]
+      ]
+    },
+    {
+      "title": "复习｜Review",
+      "english": "Connect recent lessons with today's contract negotiation.",
+      "hint": "2分钟。前三句来自最近三课，后四句是今天的要点。遮住英文，看中文说出来。",
+      "lines": [
+        [
+          "How long is this quotation valid?",
+          "这份报价的有效期是多久？（复习 Day 51）"
+        ],
+        [
+          "We can support you, but we need to limit our exposure.",
+          "我们可以支持你，但需要控制风险敞口。（复习 Day 52）"
+        ],
+        [
+          "Sign only the number that you have really counted.",
+          "只签你真正点到的数字。（复习 Day 53）"
+        ],
+        [
+          "Commit to what you have proved, not to what you hope.",
+          "承诺已经证明能做到的，而不是希望做到的。（今日要点）"
+        ],
+        [
+          "Every penalty needs a limit, a rate and a cap.",
+          "每一项扣罚都要有起扣限度、费率和上限。（今日要点）"
+        ],
+        [
+          "Give something only when you get something back.",
+          "有所得，才让步。（今日要点）"
+        ],
+        [
+          "Never use false tags to fill a shortfall.",
+          "绝不能用假标签去填补短缺。（今日要点）"
+        ]
+      ]
+    },
+    {
+      "title": "工作陈述｜Workplace briefing",
+      "english": "Give a two-minute update to management on the contract renewal.",
+      "hint": "2分钟。按“进展、数量、扣罚、付款、未决事项、建议”的顺序说。计时录音，控制在两分钟内。数字为教学假设。",
+      "lines": [
+        [
+          "Good afternoon. This is a short update on the renewal of our annual supply contract.",
+          "下午好，我简要汇报年度供货合同的续签情况。"
+        ],
+        [
+          "The buyer asked for 300 tonnes, but we offered 240 with a ten percent tolerance.",
+          "买方要求300吨，我们提出240吨，容差10%。（教学假设）"
+        ],
+        [
+          "We delivered 236 tonnes this year, so 240 is realistic.",
+          "今年我们交了236吨，所以240吨是现实的。（教学假设）"
+        ],
+        [
+          "The arsenic limit stays at 0.5 percent, and we refused exclusivity.",
+          "砷的限度维持在0.5%，我们拒绝了独家条款。（教学假设）"
+        ],
+        [
+          "The buyer will pay 85 percent within seven working days after receiving clean documents.",
+          "买方收到无误的单证后，将在七个工作日内支付85%。（教学假设）"
+        ],
+        [
+          "Two points are still open: the yearly cap on shortfall payments and the interest on late payment.",
+          "还有两点没有定：短缺赔偿的年度上限和逾期付款利息。"
+        ],
+        [
+          "The buyer also suggested mixing material under the same tags, and I refused clearly.",
+          "买方还提出用同样的标签混入其他料，我已明确拒绝。"
+        ],
+        [
+          "I recommend that we sign only after the legal review and a written answer on both open points.",
+          "我建议，等法律审阅完成并就这两点得到书面答复之后，我们再签字。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "english": "Check what you can do now, and what a safe supply contract needs.",
+      "hint": "1分钟。能不看稿说出来就打勾，说不出来的明天先复习那一句。",
+      "lines": [
+        [
+          "The committed quantity is based on real delivery records.",
+          "保证数量以真实交货记录为依据。"
+        ],
+        [
+          "The tolerance says which side has the option.",
+          "容差条款写明由哪一方选择。"
+        ],
+        [
+          "Every penalty has a starting limit, a rate and a cap.",
+          "每项扣罚都有起扣限度、费率和上限。"
+        ],
+        [
+          "Sampling, laboratories and the umpire are named in the contract.",
+          "合同写明了取样方法、化验室和仲裁化验室。"
+        ],
+        [
+          "Force majeure covers both sides and requires notice and proof.",
+          "不可抗力条款适用于双方，并要求通知和证明。"
+        ],
+        [
+          "Payment dates and late interest are clear.",
+          "付款日期和逾期利息都已写清楚。"
+        ],
+        [
+          "I can explain the price calculation step by step.",
+          "我能一步一步讲清价格怎么算。"
+        ],
+        [
+          "I can refuse to sign today and still sound friendly.",
+          "我能拒绝当天签字，同时语气依然友好。"
+        ]
+      ]
+    }
+  ]
+}
