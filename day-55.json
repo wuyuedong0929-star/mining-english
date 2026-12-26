@@ -1,0 +1,683 @@
+{
+  "day": 55,
+  "date": "2026-12-26",
+  "title": "季度业绩汇报与破碎机更换：三张报表、预算差异、现金流和设备验收",
+  "english": "Quarterly results and a new crusher: three statements, budget variance, cash flow and equipment checks",
+  "minutes": 70,
+  "modules": [
+    {
+      "title": "发音热身｜Pronunciation warm-up",
+      "english": "Say five finance words and five mining words with the right stress.",
+      "hint": "5分钟。前五个是金融词，后五个是矿业词。每个词先慢读三遍，再正常读两遍，先把重音读对，再求速度。",
+      "lines": [
+        [
+          "revenue",
+          "收入｜/ˈrevənjuː/，重音在第一音节"
+        ],
+        [
+          "receivables",
+          "应收账款｜/rɪˈsiːvəblz/，重音在第二音节 see"
+        ],
+        [
+          "depreciation",
+          "折旧｜/dɪˌpriːʃiˈeɪʃn/，主重音在 a"
+        ],
+        [
+          "variance",
+          "差异｜/ˈveəriəns/，重音在第一音节"
+        ],
+        [
+          "liability",
+          "负债｜/ˌlaɪəˈbɪləti/，主重音在 bil"
+        ],
+        [
+          "crusher",
+          "破碎机｜/ˈkrʌʃə/，重音在第一音节，sh 要读清"
+        ],
+        [
+          "conveyor",
+          "输送机｜/kənˈveɪə/，重音在第二音节"
+        ],
+        [
+          "bearing",
+          "轴承｜/ˈbeərɪŋ/，重音在第一音节"
+        ],
+        [
+          "downtime",
+          "停机时间｜/ˈdaʊntaɪm/，重音在 down"
+        ],
+        [
+          "concentrate",
+          "精矿｜/ˈkɒnsntreɪt/，重音在第一音节"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心词｜Ten key terms",
+      "english": "Learn six finance terms and four equipment terms for a quarterly report.",
+      "hint": "6分钟。前六个是金融词，后四个是设备词。先遮住中文说意思，再用每个词说一个短句。重点分清利润表和现金流量表：有利润，不等于有现金。",
+      "lines": [
+        [
+          "income statement",
+          "利润表：一段时间内的收入、费用和利润"
+        ],
+        [
+          "balance sheet",
+          "资产负债表：某一天的资产、负债和权益"
+        ],
+        [
+          "cash flow statement",
+          "现金流量表：一段时间内现金从哪里来、到哪里去"
+        ],
+        [
+          "gross profit",
+          "毛利：收入减去销售成本"
+        ],
+        [
+          "retained earnings",
+          "留存收益：历年累计、没有分给股东的利润"
+        ],
+        [
+          "working capital",
+          "营运资金：这里指应收账款加存货，减应付账款"
+        ],
+        [
+          "jaw crusher",
+          "颚式破碎机：用两块颚板把矿石压碎的设备"
+        ],
+        [
+          "spare parts",
+          "备件：用来更换损坏零件的存货"
+        ],
+        [
+          "planned maintenance",
+          "计划性维护：在设备坏之前按时间表保养"
+        ],
+        [
+          "test run",
+          "试运行：正式使用前先开机检验"
+        ]
+      ]
+    },
+    {
+      "title": "十个核心句｜Ten core sentences",
+      "english": "Explain results and equipment problems in short, clear sentences.",
+      "hint": "8分钟。前五句是金融，后五句是矿业。每句读三遍：第一遍看英文，第二遍只看中文说英文，第三遍加上停顿，像站在董事面前一样说。",
+      "lines": [
+        [
+          "Revenue was below budget this quarter.",
+          "本季度收入低于预算。"
+        ],
+        [
+          "We made a profit, but our cash went down.",
+          "我们有利润，但现金减少了。"
+        ],
+        [
+          "Our customers still owe us money.",
+          "客户还欠我们钱。"
+        ],
+        [
+          "The new machine is an asset, not an expense.",
+          "新机器是资产，不是费用。"
+        ],
+        [
+          "Net profit goes into retained earnings.",
+          "净利润会进入留存收益。"
+        ],
+        [
+          "The main crusher stopped for nine days.",
+          "主破碎机停了九天。（教学假设）"
+        ],
+        [
+          "We were waiting for a spare part.",
+          "我们当时在等一个备件。"
+        ],
+        [
+          "Turn off the power before you open the machine.",
+          "打开机器之前先断电。"
+        ],
+        [
+          "Please check the oil and the bearings every day.",
+          "请每天检查机油和轴承。"
+        ],
+        [
+          "We need a test run before we accept the machine.",
+          "接收机器之前，我们需要试运行。"
+        ]
+      ]
+    },
+    {
+      "title": "数字训练｜Numbers and a short calculation",
+      "english": "Say money, percentages, grades and tonnes, then explain why cash fell short of profit.",
+      "hint": "5分钟。以下数字全部是教学假设，不是市场报价。小数点读 point，10.7% 读作 ten point seven percent。先自己算停机损失和经营现金流，再开口读。",
+      "lines": [
+        [
+          "Revenue was 500,000 dollars, and the budget was 560,000.",
+          "收入是50万美元，预算是56万美元。（教学假设）"
+        ],
+        [
+          "The variance is 60,000 dollars, or 10.7 percent.",
+          "差异是6万美元，也就是10.7%。（教学假设）"
+        ],
+        [
+          "We sold 25 dry tonnes, and the average grade was 65 percent tin.",
+          "我们卖出25干吨，平均锡品位65%。（教学假设）"
+        ],
+        [
+          "The plan was 28 tonnes in 84 working days.",
+          "计划是84个工作日生产28吨。（教学假设）"
+        ],
+        [
+          "That is one tonne every three days, so nine days cost us three tonnes.",
+          "也就是每三天一吨，所以停九天少了三吨。（教学假设）"
+        ],
+        [
+          "Three tonnes at 20,000 dollars per tonne is 60,000 dollars.",
+          "三吨，每吨20,000美元，就是6万美元。（教学假设）"
+        ],
+        [
+          "Gross profit was 150,000 dollars, so the gross margin was 30 percent.",
+          "毛利是15万美元，所以毛利率是30%。（教学假设）"
+        ],
+        [
+          "Net profit of 40,000 plus depreciation of 20,000 makes 60,000.",
+          "净利润4万加折旧2万，等于6万美元。（教学假设）"
+        ],
+        [
+          "Working capital took 55,000, so operating cash flow was only 5,000.",
+          "营运资金占用了55,000，所以经营现金流只有5,000美元。（教学假设）"
+        ],
+        [
+          "The new loan is 30,000 dollars at 10 percent, so interest is 3,000 a year.",
+          "新贷款3万美元，年利率10%，所以每年利息3,000美元。（教学假设）"
+        ]
+      ]
+    },
+    {
+      "title": "影子跟读｜Shadowing",
+      "english": "Explain the quarter in one smooth story, from the machine to the cash.",
+      "hint": "5分钟。把八句当成一段话。第一轮逐句跟读，第二轮晚半秒跟读，第三轮脱稿说大意。重读 profit、cash、asset。",
+      "lines": [
+        [
+          "This quarter, one machine changed all our numbers.",
+          "这个季度，一台机器改变了我们所有的数字。"
+        ],
+        [
+          "The crusher broke, so we produced and sold less.",
+          "破碎机坏了，所以我们产量和销量都下降了。"
+        ],
+        [
+          "That hit the income statement first.",
+          "这首先影响了利润表。"
+        ],
+        [
+          "Then we bought a new crusher with cash and a loan.",
+          "然后我们用现金和贷款买了新破碎机。"
+        ],
+        [
+          "That changed the cash flow statement and the balance sheet.",
+          "这改变了现金流量表和资产负债表。"
+        ],
+        [
+          "We still made a profit, but our cash went down.",
+          "我们仍然有利润，但现金减少了。"
+        ],
+        [
+          "Profit tells you how well you did.",
+          "利润告诉你做得怎么样。"
+        ],
+        [
+          "Cash tells you how long you can continue.",
+          "现金告诉你还能撑多久。"
+        ]
+      ]
+    },
+    {
+      "title": "商务寒暄｜Small talk",
+      "english": "Make friendly conversation before a results meeting, then start on time.",
+      "hint": "3分钟。一人分饰两角。寒暄控制在一分钟内，最后两句自然转入汇报。",
+      "lines": [
+        [
+          "Good morning. How was the drive to the site?",
+          "早上好。来矿区的路上怎么样？"
+        ],
+        [
+          "Slow. There was a lot of rain last night.",
+          "很慢，昨晚下了大雨。"
+        ],
+        [
+          "I am glad you got here safely. Would you like some coffee?",
+          "很高兴你平安到了。要喝点咖啡吗？"
+        ],
+        [
+          "Yes, please. It smells very good.",
+          "好的，谢谢，闻起来很香。"
+        ],
+        [
+          "It is local coffee. We are proud of it.",
+          "这是本地咖啡，我们很自豪。"
+        ],
+        [
+          "I can see why. How is the team?",
+          "难怪。团队怎么样？"
+        ],
+        [
+          "Tired, but happy. The new crusher is running.",
+          "有点累，但很高兴，新破碎机已经在运转了。"
+        ],
+        [
+          "Good news. Shall we look at the numbers?",
+          "好消息。我们来看看数字吧？"
+        ]
+      ]
+    },
+    {
+      "title": "金融业务｜Reporting results against budget",
+      "english": "Link the three statements and answer simple questions from an auditor.",
+      "hint": "5分钟。前五句讲三张报表怎样连起来，后五句是审计问答。语气平稳，先说事实，再说原因。",
+      "lines": [
+        [
+          "The income statement shows a net profit of 40,000 dollars.",
+          "利润表显示净利润4万美元。（教学假设）"
+        ],
+        [
+          "We paid a dividend of 10,000, so retained earnings rose by 30,000.",
+          "我们派了1万美元股息，所以留存收益增加了3万美元。（教学假设）"
+        ],
+        [
+          "We add back depreciation because no cash left the company.",
+          "折旧要加回来，因为没有现金流出公司。"
+        ],
+        [
+          "Higher receivables mean less cash today.",
+          "应收账款增加，意味着今天的现金更少。"
+        ],
+        [
+          "The closing cash must match the cash on the balance sheet.",
+          "期末现金必须和资产负债表上的现金一致。"
+        ],
+        [
+          "Auditor: Why is your gross margin 30 percent, not 35?",
+          "审计师：毛利率为什么是30%，而不是35%？（教学假设）"
+        ],
+        [
+          "You: We sold fewer tonnes, but our fixed costs stayed the same.",
+          "你：我们卖的吨数少了，但固定成本没有变。"
+        ],
+        [
+          "Auditor: Can you show me the invoice for the new crusher?",
+          "审计师：能给我看新破碎机的发票吗？"
+        ],
+        [
+          "You: Yes. Here are the invoice, the bank payment and the delivery note.",
+          "你：可以。这是发票、银行付款凭证和送货单。"
+        ],
+        [
+          "You: Please send your questions by email, and we will answer today.",
+          "你：请把问题用邮件发来，我们今天答复。"
+        ]
+      ]
+    },
+    {
+      "title": "矿业业务｜Receiving and checking a new crusher",
+      "english": "Check a new machine at delivery, test it safely, and keep it running.",
+      "hint": "5分钟。像站在设备旁边和供应商、维修工说话一样读。安全句要读得慢而坚定。断电、上锁和试机步骤以厂家手册和现场安全规定为准。",
+      "lines": [
+        [
+          "Please check the serial number against the invoice and the customs papers.",
+          "请把序列号和发票、报关文件核对一遍。"
+        ],
+        [
+          "Take photos of any damage before we unload.",
+          "卸货之前，把所有损坏的地方拍下来。"
+        ],
+        [
+          "The jaw plates are new, but one belt is missing.",
+          "颚板是新的，但少了一条皮带。"
+        ],
+        [
+          "Write the missing part on the delivery note, and both of us sign.",
+          "把缺件写在送货单上，我们双方签字。"
+        ],
+        [
+          "Turn off the power, lock it, and test that it is off.",
+          "切断电源，上锁，再确认确实没电。"
+        ],
+        [
+          "Keep everyone away from the crusher during the test run.",
+          "试运行期间，所有人都要远离破碎机。"
+        ],
+        [
+          "Stop the machine if you hear a strange noise.",
+          "如果听到异常声音，就停机。"
+        ],
+        [
+          "What does the warranty cover, and for how long?",
+          "保修包括什么，期限多长？"
+        ],
+        [
+          "Which spare parts should we keep on site?",
+          "我们现场应该备哪些备件？"
+        ],
+        [
+          "Record every stop: the time, the reason and the repair.",
+          "每次停机都要记录：时间、原因和维修内容。"
+        ]
+      ]
+    },
+    {
+      "title": "15分钟角色扮演｜Pressure role-play",
+      "english": "Defend honest numbers when a director asks hard questions about profit, cash and a broken crusher.",
+      "hint": "15分钟。前5分钟照读，中间5分钟只看中文说英文，最后5分钟互换角色并脱稿。情景：你是一家锡矿公司的财务经理，正在向董事汇报本季度业绩。主破碎机坏过，公司刚买了新的。人物和数字均为教学假设。",
+      "lines": [
+        [
+          "Director: Revenue is 60,000 dollars below budget. What happened?",
+          "董事：收入比预算少6万美元，怎么回事？（教学假设）"
+        ],
+        [
+          "You: Our main crusher stopped for nine working days. We sold three tonnes less.",
+          "你：主破碎机停了九个工作日，我们少卖了三吨。（教学假设）"
+        ],
+        [
+          "Director: Was the tin price lower too?",
+          "董事：锡价也下降了吗？"
+        ],
+        [
+          "You: No. The price was on budget. The problem was volume, not price.",
+          "你：没有，价格和预算一致。问题在数量，不在价格。"
+        ],
+        [
+          "Director: But you still made a profit.",
+          "董事：但你们还是有利润。"
+        ],
+        [
+          "You: Yes. Net profit was 40,000 dollars, after interest and tax.",
+          "你：是的。扣除利息和税后，净利润是4万美元。（教学假设）"
+        ],
+        [
+          "Director: Then why did our cash fall by 35,000?",
+          "董事：那为什么我们的现金少了35,000？（教学假设）"
+        ],
+        [
+          "You: Because profit is not cash. There are three main reasons.",
+          "你：因为利润不是现金。主要原因有三个。"
+        ],
+        [
+          "Director: Go on. What is the first one?",
+          "董事：接着说，第一个是什么？"
+        ],
+        [
+          "You: Receivables went up by 50,000. One buyer has not paid yet.",
+          "你：应收账款增加了5万，有一个买家还没付款。（教学假设）"
+        ],
+        [
+          "Director: And the second?",
+          "董事：第二个呢？"
+        ],
+        [
+          "You: Inventory went up by 20,000. Ore piled up beside the broken crusher.",
+          "你：存货增加了2万。矿石堆在坏掉的破碎机旁边。（教学假设）"
+        ],
+        [
+          "Director: And the third?",
+          "董事：第三个呢？"
+        ],
+        [
+          "You: We bought a new crusher for 60,000. The bank lent us 30,000 of that.",
+          "你：我们花6万买了新破碎机，其中3万是银行贷款。（教学假设）"
+        ],
+        [
+          "Director: I cannot see that 60,000 in the income statement.",
+          "董事：我在利润表里看不到这6万。（教学假设）"
+        ],
+        [
+          "You: That is right. It is an asset, so it is on the balance sheet.",
+          "你：对。它是资产，所以在资产负债表上。"
+        ],
+        [
+          "Director: So when does it become an expense?",
+          "董事：那它什么时候变成费用？"
+        ],
+        [
+          "You: Slowly. We depreciate it over five years, 12,000 a year.",
+          "你：慢慢地。我们分五年折旧，每年12,000。（教学假设）"
+        ],
+        [
+          "Director: The bank wants better numbers. Record next month's shipment in this quarter.",
+          "董事：银行想看更好的数字。把下个月那批货记到这个季度。"
+        ],
+        [
+          "You: I cannot do that. The goods are still ours, so there is no sale.",
+          "你：不行。那批货还是我们的，还不能算销售。"
+        ],
+        [
+          "Director: Then add the 12,000 repair bill to the equipment.",
+          "董事：那把12,000的维修费加到设备里去。（教学假设）"
+        ],
+        [
+          "You: No, sorry. It was a normal repair, so it is an expense.",
+          "你：抱歉，不行。那是日常维修，所以是费用。"
+        ],
+        [
+          "Director: All right. Is the new crusher safe to use?",
+          "董事：好吧。新破碎机可以安全使用吗？"
+        ],
+        [
+          "You: Yes. It passed the test run, and the key spare parts are on site.",
+          "你：可以。它通过了试运行，关键备件也在现场。"
+        ],
+        [
+          "Director: What do you need from the board?",
+          "董事：你需要董事会做什么？"
+        ],
+        [
+          "You: Please approve 4,000 dollars a month for planned maintenance.",
+          "你：请批准每月4,000美元的计划性维护费。（教学假设）"
+        ],
+        [
+          "Director: What will we get for that money?",
+          "董事：这笔钱能换来什么？"
+        ],
+        [
+          "You: Fewer stops, steady production and better cash flow.",
+          "你：更少的停机、稳定的生产和更好的现金流。"
+        ]
+      ]
+    },
+    {
+      "title": "五句听写｜Dictation",
+      "english": "Write down five short sentences, then check every number and word ending.",
+      "hint": "4分钟。请搭档朗读或自己录音后听写，每句听两遍。写完再对照原文，重点检查数字、复数 s 和过去式。",
+      "lines": [
+        [
+          "Net profit was forty thousand dollars.",
+          "净利润是4万美元。（教学假设）"
+        ],
+        [
+          "Our cash fell by thirty-five thousand dollars.",
+          "我们的现金减少了35,000美元。（教学假设）"
+        ],
+        [
+          "The crusher stopped for nine working days.",
+          "破碎机停了九个工作日。（教学假设）"
+        ],
+        [
+          "Depreciation is an expense, but it is not a cash payment.",
+          "折旧是费用，但不是现金付款。"
+        ],
+        [
+          "Please check the spare parts before the test run.",
+          "试运行之前，请检查备件。"
+        ]
+      ]
+    },
+    {
+      "title": "五题口语｜Speaking",
+      "english": "Answer five questions in two or three short sentences, without reading.",
+      "hint": "4分钟。先自己回答30秒，再看示范。示范不用背，能说出两个关键词就算过关。",
+      "lines": [
+        [
+          "Question 1: What are the three main financial statements?",
+          "问题1：三张主要财务报表是什么？"
+        ],
+        [
+          "Model: The income statement, the balance sheet and the cash flow statement. They are linked.",
+          "示范：利润表、资产负债表和现金流量表。它们是相互联系的。"
+        ],
+        [
+          "Question 2: Can a company make a profit and still run out of cash?",
+          "问题2：公司有利润，也可能没有现金吗？"
+        ],
+        [
+          "Model: Yes. Customers may pay late, and stock may go up. New equipment also uses cash.",
+          "示范：可能。客户可能晚付款，存货可能增加，买新设备也要用现金。"
+        ],
+        [
+          "Question 3: Why do we add back depreciation?",
+          "问题3：为什么要把折旧加回来？"
+        ],
+        [
+          "Model: It reduces profit, but no cash leaves the company. So we add it back.",
+          "示范：它减少利润，但没有现金流出公司，所以要加回来。"
+        ],
+        [
+          "Question 4: Your crusher breaks today. What do you do first?",
+          "问题4：今天破碎机坏了，你先做什么？"
+        ],
+        [
+          "Model: First, I turn off the power and lock it. Then I call the mechanic and record the time.",
+          "示范：我先断电并上锁，然后叫维修工，并记录时间。"
+        ],
+        [
+          "Question 5: Your boss wants to record a sale too early. What do you say?",
+          "问题5：老板想提前确认销售，你怎么说？"
+        ],
+        [
+          "Model: I am sorry, I cannot do that. The goods are still ours. We will record it next month.",
+          "示范：对不起，我不能这样做。货还是我们的，我们下个月再记。"
+        ]
+      ]
+    },
+    {
+      "title": "复习｜Review",
+      "english": "Connect three recent lessons with today's report.",
+      "hint": "2分钟。前三句来自最近三课，后四句是今天的要点。遮住英文，看中文说出来。",
+      "lines": [
+        [
+          "What exactly will you use the advance for?",
+          "这笔预付款你具体打算用在什么地方？（复习 Day 52）"
+        ],
+        [
+          "The physical count does not match your records.",
+          "实物清点结果与你们的记录不一致。（复习 Day 53）"
+        ],
+        [
+          "Anything above that should be a target, not an obligation.",
+          "超出的部分应该是目标，而不是义务。（复习 Day 54）"
+        ],
+        [
+          "Net profit links the income statement to the balance sheet.",
+          "净利润把利润表和资产负债表连起来。（今日要点）"
+        ],
+        [
+          "Profit is not cash.",
+          "利润不是现金。（今日要点）"
+        ],
+        [
+          "A new machine is an asset. A normal repair is an expense.",
+          "新机器是资产，日常维修是费用。（今日要点）"
+        ],
+        [
+          "Turn off the power before you touch the machine.",
+          "碰机器之前先断电。（今日要点）"
+        ]
+      ]
+    },
+    {
+      "title": "工作陈述｜Workplace briefing",
+      "english": "Give a two-minute quarterly report that covers results, cash and equipment.",
+      "hint": "2分钟。按“收入、原因、利润、现金、设备、请求”的顺序说。计时录音，控制在两分钟内。数字为教学假设。",
+      "lines": [
+        [
+          "Good morning. Here is our report for the quarter.",
+          "早上好。这是我们本季度的汇报。"
+        ],
+        [
+          "Revenue was 500,000 dollars, which is 10.7 percent below budget.",
+          "收入是50万美元，比预算低10.7%。（教学假设）"
+        ],
+        [
+          "The main reason was a broken crusher. We lost nine working days.",
+          "主要原因是破碎机故障，我们损失了九个工作日。（教学假设）"
+        ],
+        [
+          "Gross margin was 30 percent, and net profit was 40,000 dollars.",
+          "毛利率是30%，净利润是4万美元。（教学假设）"
+        ],
+        [
+          "Cash fell from 100,000 to 65,000 dollars.",
+          "现金从10万美元降到65,000美元。（教学假设）"
+        ],
+        [
+          "We bought a new crusher, and one buyer still owes us money.",
+          "我们买了新破碎机，还有一个买家欠我们钱。"
+        ],
+        [
+          "The new crusher has passed its test run.",
+          "新破碎机已经通过试运行。"
+        ],
+        [
+          "Next month, we will collect the late payment and start planned maintenance.",
+          "下个月，我们会收回逾期款，并开始计划性维护。"
+        ],
+        [
+          "We ask the board to approve 4,000 dollars a month for this work.",
+          "我们请董事会批准每月4,000美元用于这项工作。（教学假设）"
+        ],
+        [
+          "Thank you. I am happy to take your questions.",
+          "谢谢。欢迎提问。"
+        ]
+      ]
+    },
+    {
+      "title": "完成清单｜Checklist",
+      "english": "Check what you can say now about results, cash and equipment.",
+      "hint": "1分钟。能不看稿说出来就打勾，说不出来的明天先复习那一句。",
+      "lines": [
+        [
+          "I can name the three financial statements in English.",
+          "我能用英文说出三张财务报表。"
+        ],
+        [
+          "I can explain why profit and cash are different.",
+          "我能解释利润和现金为什么不同。"
+        ],
+        [
+          "I can say why we add back depreciation.",
+          "我能说出为什么要加回折旧。"
+        ],
+        [
+          "I can explain a budget variance with a number and a reason.",
+          "我能用一个数字和一个原因解释预算差异。"
+        ],
+        [
+          "I can answer an auditor politely and show documents.",
+          "我能礼貌地回答审计师并出示文件。"
+        ],
+        [
+          "I can check a new machine at delivery.",
+          "我能在交货时检查新机器。"
+        ],
+        [
+          "I can give the main safety steps before a repair.",
+          "我能说出维修前的主要安全步骤。"
+        ],
+        [
+          "I can refuse to change the numbers.",
+          "我能拒绝改动数字。"
+        ]
+      ]
+    }
+  ]
+}
